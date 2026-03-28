@@ -1,0 +1,386 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+1.
+Part-A
+ay Examples of a Personal Assistant using speech recognition
+b
+9
+are
+(1) Alexa
+Sivi
+Google Assistant
+The process that changes the singular
+plural noun is called as Lemmatization.
+noun to
+It changes the form from singular to plural based
+on the dictionary words.
+Lemma plays a major role in lingustics definitions.
+because lemma is the root wood of word of the
+word, so the important without the root word there
+Such meaning to
+to the sentence.
+is
+no
+dy Given word international.
+Using morphology,
+stem nation
+=
+affix z inter-nation-al
+2
+VARDHAMAN
+Q.No.
+9 Syntax is
+one of the phases in NLD and this phase
+checks the meaning of the words and order of the
+words.
+Ext Agra goes to Poonam..
+The above example does have any meaning and the
+are incorrect. So it is rejected
+order of the words.
+in Syntax Phase.
+Semantic is also one of the phases in NLP and this
+Phase checks
+the meaning of
+the sentence and the
+tone of the sentence.
++ The two main approaches to syntax analysis used
+P
+tree banks are
+Top-bottom approach..
+(i) Botton - top approach.
+و
+shift -reducing parsing algorithm.
+by
+Cyk algofthm achieve shows that
+the given.
+string is member.
+of the
+given grammer by using
+chart parsing.
+3
+VARDHAMAN
+Q.No.
+string] = { "alg", "Igo", "gor", "ori", "rit", "ith", "thm"}"
+String 2 = { "log", "oga", "gar","art", "it", "1th", "thm"}
+A = strings
+Be String2
+|A| = length of strings, |B|= length of string2.
+|A| = 7
+181 = 7.
+Хахва
+(A0B)
+=
+(ANB)
+Common in both strings and string2.
+{ "rit", "ith", "thm"}
+|AnBl
+z
+3.
+(AUB) = (A|+|B|-|AMB|
+LAUB❘ = 7 +7 -3
+(AUB)
+= 1
+Jaccard Distance (ngrams = 3)
+17
+≈ 0.27...
+12
+AnBl
+LAUBT
+VARDHAMAN
+Q.No.
+Given,
+S1 Good
+S2 = GOAT.
+hgrams
+= 2
+S₁ = { "GO", "00", "OD"}
+52 = { "GO", "OA", "DAT"}
+2
+(S1n52) = {"GO"}
+(51) = 3
+(521 = 3
+|51752/= 1
+|31 US2|2|31|+|s2|-|sins2)
+= 3+3-1
+= 5
+| SIUS2/= 5.
+1517521
++
+Jaccard distance
+ISIUS2)
+5
+= 0.2
+1. Jaccard distance (ngrams=2)
+is.
+-0.2.
+Operations of Edit Distance method are.
++ Calculating TP, FP, TN, FN.
+4
+VARDHAMAN
+Q.No.
+BabyB
+5. Given
+Sata
+·S+a-ala
+5+(9)
+sting & "a- (a+a)".
+Stack
+Temprat
+Wrong
+Input
+stack
+Action.
+to
+Da-(ata)
+shift
+$a
+$-(a+a)
+shift
+$a-
+$ (a+a)
+shitt
+$a-C
+$ata)
+shift.
+$a-(a
+$+a)
+shift
+$a-(a+
+$a)
+shift.
+a-lata
+$)
+Reduce
+stata
+$a-(s
+$)
+5
+VARDHAMAN
+Q.No.
+5 Given,
+stata
+Stara la
+S+ (a)
+Part-B
+string + "a-(a+a)"
+Stack
+Input
+Action
+$
+$a-(a+a) $
+shift
+$a
+$-(a+a)$
+Reduce
+s→ a
+& S
+$-(a+a)
+shift
+$5-
+$(a+a)
+shift.
+$5-1
+$a+a)$
+shift
+$5-(a
+$+a) $
+Reduce
+579
+$ 5-(s
+$ +α) $
+shift.
+$ 5-(St
+$ a) $
+shift
+VARDHAMAN
+Q.No.
+$ 5-(s+a
+$1
+Reduce
+6+s
+$ 5-(s+s
+$)
+shift
+$ S-(s+s)
+$
+Error
+not
+1. It is possible to construct the shift.
+the following grammer.
+reduce
+Parsing
+for
+4 Topic boundary detection method consists of two.
+Sub-boundaries.
+i) Sentence boundary...
+) End boundary.
+Topic boundary detection method is used to detect
+the boundary words of the given sentences and
+it helps to find the
+(i) Sentence boundary+
+Pos of the word.
+Sentence boundary is the one of the method of
+Topic boundary detection and it helps to find
+of the sentence. And it helps.
+the no. of Sentences in each long sentence.
+the
+end word
+to find
+7
+VARDHAMAN
+Q.No.
+Ext Today it will rain. It is rainy season.
+Pro Sentence boundary words
+2
+rain,
+Season
+from the above example, it is clearly shown that
+two different sentences and they are
+there are
+combined as a
+of this method.
+once sentence. So with the help.
+we
+Can
+easily find the
+$ words
+at the end of each sentence. And this
+at the
+that are
+method only gives the words that are
+end of the sentences, and the major advantage
+of this method is let to
+Sentences
+ye
+present in it. And
+is that it sometimes gives the incorrect words
+know the number of
+the disadvantage
+which
+are not at the
+end of the sentence.
+ε End boundary +
+End
+boundary
+boundary detection method and it is useful
+in many reasons like to find the
+Sentence
+Ext Today it will rain. It is rainy season.
+95
+one at the method of Topic
+end of the
+8
+VARDHAMAN
+Q.No.
+End
+boundary word season.
+the word at the
+ea end of all the
+So it is helpful to find the
+from the above example, it is shown that it gives.
+sentences
+end of the very
+length sentences easily and this method cannot.
+give the
+words at the middle. And the advantage
+of it is to find the end of the sentence.
+And the disadvantage of it.
+is it sometimes gives.
+the
+по
+wrong words and it cannot detect the
+end word of the sentence when there is
+end punduation.
+.. These are the two methods in topic-boundary
+detection method.
+5 Given,
+G= (V,T,P,S)
+S✈ SA
+AAA
+S+ a
+A→b
+string: abbb
+VARDHAMAN
+Q.No.
+use
+To show that the given string is member of given.
+grammer, we can
+shift-Reducing Parsing method.
+Because in this method it the given string accepts.
+that means if the sumput is empty
+Operations then.
+is
+a
+we can
+say
+given.
+member of the Grammer.
+Stack
+Input
+an after all the
+that the given string
+Action
+$
+$ abbb
+shift
+$ a
+$bbb
+Reduce
+Sta
+હું ડ
+$bbb
+shift.
+$sb
+$bb
+Reduce
+Ab→b.
+$SA
+$bb
+Reduce
+S+SA
+$ S
+$bb
+shift
+$sb
+$b
+10
+Reduce
+A+b
+Reduce
+S+SA
+.
+$54
+$b
+VARDHAMAN
+Q.No.
+$S
+$ sb
+$6
+shift
+Reduce
+4 +6.
+$ SA
+& S
+FA
++A
+Reduce
+S→SA
+ACCEPT
+- The given string is accepted, so
+the
+we can.
+say that
+given string is the member of the given grammer,
+7
+Given,
+stings
+z
+algorithm
+string 2 = logarithm....
+9 Jaccard Distance (ngrams =3)
+To calculate the Taccard distance (ngrams = 3)
+first we have to split the strings as char length = 3.
+calculate the distance.
+and then
+11

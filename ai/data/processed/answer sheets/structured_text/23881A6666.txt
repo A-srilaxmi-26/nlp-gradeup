@@ -1,0 +1,21 @@
+===== PART A =====
+
+1a | $ shift $5-lata )$ reduce sat a $5-15 $5-(5) $ shift accepted Areat VCE Q.No.  Alexa Siri Past-A
+
+1e |  Gemini Syntax - It is the structure of a sentence Semantic - It is the meaning of
+
+1i |  delete or sentence. Good Goat 6,0 - 2 G, o, a, t, d -5 -2/5 = 0.4 9) Shift-reduce passing a word 6 Q.No. I lemma is the base form, it plays a very important role in linguistic definitions as it is important to known base forms.
+
+1j |  replace insert
+
+
+===== PART B =====
+
+3 |  Unification Based Morphology- - Represents linguistic information feature Structures. as --> using unification it merges morpheme features into valid word forms. Ex-"cats"-> unify (base: cat, Pos: noun) and (number: plural) output - Advantages- { base : cat, Pos: noun number: plural }. - Excellent for handling ambiguity. Flexible Feature driven. Unification based morphology in feature based and flexible and is different from functional morphology which is code driven and reusable. 2 Q.No. 41) Topic Boundary detection method-. It checks when a topic starts in a topic ends and other Sentence. Ex= "Hello. How are you?' " -> Two Sentences detected. Advantages- It improves summarization, indexing. and retrieval. Challenges - • Topic ambiguity. Variations in writing style and language. Methods- • Rule-Based - looks for topic headings, discourse markers and keywords. • Machine learning - Make classifiers learn. features like cue words, term frequency changes and cohesion scores.. •Topic Modelling - Uses algorithms like LDA, NMF to detect topic shifts from changes. in topic distributions. Features- - Lexical cohesion Q.No.
+
+5 |  - Name entity changes. - Semantic similarity drop from segments. Stata s-sa-ala 5-> (a) a-(ata) Stack $ Input a-(ata)$ •Action shift Sa -(ata)$ reduce s->a $5 -(a+a)$ shift SS- ((a+a)$ shift $5-C ata) $ shift $5-69 +α) $ shift. $5-Cat
+
+6 |  g words. Part-B S->SA A AA Sa A→ b abbb 1234 4 오 3 " (1,1)-a 1 SA A SS S 2 A AA (2,2)-b 3 AA 4A (1,2) A (3.3)-b A (2,3) (1,1) (2,2) (414)-b (2,2) (3,3) S A P A A A S (3,4)) A (3,3) (4,4) (1,1) (1,2) S S AA x x 7 A 11. (1,3) (1,2,3) AA (2,3) (3,3) A A
+
+7 |  algorithm logarithm rithm-5 ala, 1,0, g, n, i, t, h, m- 9. 4/1 25/9 =0.55. 1 g о ri i 23456 112345 + 4 m 789 67 8 0 222 223 14 6 3 33233 i - 28 a 5 6 + hg M 9/8 4 3 4 3 3 4 4 4 4 4 4 3 4. 555543 7 666 6 5 4 8 7 7 7 7 6 5 4 8 8 8 7 6 replace I with a replace o with L replace a with o. 5 4 33 a b h h hom 5 6 7 567 5 6 7 6 7 5 6 ч 5 4 34 543 5 Q.No. 1)
+

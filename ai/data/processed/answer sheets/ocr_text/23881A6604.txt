@@ -1,0 +1,320 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+Part-A
+1.) as) The example of personal assistant
+recognition"
+ore h
+0
+°
+• using speech
+Calling through siri / along, cle
+• Accesing application Unrough
+voice
+Common
+mord.
+So, the speech will be recognited and
+then the operation will be performed.
+word
+is
+of the charging letters form
+mouse
+and
+mouse
+the
+b) The process
+(singular) to mice (pural). In this case
+said to be sing wor
+they ore pural mise. In this the linguistic
+process undergoes through stemming, lemma and
+we
+other.
+c.) Lemma: The word lemma is on process.
+precess called
+lemnation, where the word is reduced
+the prefin and sutin,
+by removing
+· Eni- Eating - Eat, Crying - Cry.
+It will Produce on
+meaning
+word.
+2
+VARDHAMAN
+Q.No.
+d) Griven word International! It has a stem and
+oldin, We
+con
+find it by
+the help of morphology.
+Inler national,
+assin stem
+e) Syntons The word or bakken woch all at they
+ending up
+to
+given a meaning.
+of
+Semantic:- It is.
+weather way
+spllited
+orc
+to divide, and cheak
+work which have been.
+gromaticaly correct.
+moin
+4) The
+in Greebonk
+approaches to synton oralysis used
+ore 1.
+°
+• Meoving fill word and sonlarce.
+Morplony.
+g) and huster
+"Shift reducing parsing" is the pering
+Imput symboles..
+algosethes
+process
+VARDHAMAN
+Q.No.
+i) Given lue words,
+-GOOD
+- GOAT
+АЛВ
+→ {GO} = ANB
+GOAOT) AUB
+= 2/5 = 0.4
+The Joccord distorce = 1-0.4
+-0.6.
+;;) The different operation in Edit distorce Meth-
+°
+Insertion
+detection
+h) The CYK algoythm ochieve the
+is
+weater
+on
+string
+gromnes
+is there orvol.
+VARDHAMAN
+Q.No.
+Port-B
+=
+(4.) Topic Boundary detection: An detection methodology
+which is sused to diff-
+-encitate topic where
+Using some
+algonthem.
+the
+Every porograph, sen lovce, ele hove on, unique
+senforce,
+topic to read or write about so maintoin
+Logic division to prevent the overriding towards
+other logics.
+algorithm
+By
+the
+we
+of different methods, and
+will be able to divide the
+florge amount of peragraphs, data, essay, etc.
+one i's
+The most simple
+points, full stop,
+by reconizding the
+By
+we have to
+There
+comma and all ollier porothosis..
+to waiselain the logic deividion
+other high-end applicational y
+use
+ore neffrods like :-
+•
+о
+°
+Clustering
+• Supervised hearing
+• Prontitis checki
+5
+VARDHAMAN
+Q.No.
+With the help of this method.
+difloricate
+-
+Supervised Learning :- Im this
+This will
+We
+Lapic
+method which
+is on learing metrodalgy
+of Alond ML.
+learn, regorize
+ovd ovelysi
+the date throughly and understord logic
+devidion like cittier.
+So,
+On
+supervised Leoniving wellipel
+com
+ovalyse the overall by understanding it.
+» Clustering Chistoing of the dafa to.
+get the topic devidion.
+The clustering methods sun along the
+progrph
+clusters and
+ΟΥ
+senforce and process
+give
+and process through
+"the topic boundarys.
+> Full stop, Prontotis, cles. By the help of
+Jett slop, commo, etc
+we
+con
+get the
+Topic boundary...
+6
+VARDHAMAN
+Q.No.
+5.) Griven dalo,
+S-a+a
+S-a-ala
+S> (a)
+For the string ("a- (o+n))".
+shift reducing prosing we get.
+By using
+Steps
+Stock
+Input
+Action.
+-23+56
+a-
+-(ata) Shift
+a
+-(040)
+Reduce
+S
+-(a+o)
+Shift
+4
+5-
+(ata)
+Shift
+S-C
+ата)
+Shift
+5-(a
++a)
+Reduce s-sa
+Redure (a)
+7
+S-Ca
+a)
+Shift
+8
+S-Caras
+a
+Shift
+9
+S-(2+0)
+)
+Reduce
+10
+S-(2)
+о
+Redeve S-3 (a)
+S
+S
+Accept
+VARDHAMAN
+Q.No.
+6.) Given a
+content free
+gromner.
+G-CUTBS).
+Production -
+S-SA
+AAA
+5-59
+A b
+String:- abbb.
+Check that the
+given grommer
+1
+237
+4
+-
+4
+4
+b
+given string
+02
+104
+wing
+member of
+Сука
+3 2
+1
+a
+b
+b
+3
+S
+MSAD
+0
+2S0
+2
+31
+4
+b
+b
+b
+(SA).
+(1,2)
+(11)(22), de
+8
+VARDHAMAN
+Q.No.
+S
+✓
+✓
+A
+✓
+✓
+AA
+A
+1
+given string is
+.: Yes, the
+the grommer
+the member of
+VARDHAMAN
+Q.No.
+7) a) Evaluating the distorce between the
+given
+"strings algorithm ovel logonthem.
+AAB = (algorithm
+2
+}
+AUB- {alogos.thm }.
+=9/9
+5
+1.
+Jaccord Distorce =)
+b.) Edit Distorce Melled.
+1-1=0.
+Alqosition to covert requis logos,this.
+Required "34"
+The
+process. conversion requires "
+10
+VARDHAMAN
+Q.No.
+2.)
+The performance approach in structure of
+documents
+An structural docement have some
+performage render or precess
+the storeh
+ensuring
+11

@@ -1,0 +1,422 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+PART-B
+4) Boundary detection method (BDM)
+of
+• Boundary detection method can identify where.
+the Sentence should ende and where the sentence
+Starts.
++ Examples
+Ram went to park. He played cricket.
+Splitting sentences
+Sentence 1+ Ram want to park
+Sentence 24- the played cricket.
+* Boundary detection methode identity by the
+period stop.
+* in there the centence stop by
+the period.
+#challanger in Boundary Detection method.
+3) Abbrivation
+*
+Boundary declections faile in defecting Abbrivatione
+here.
+Exty D.x.
+3) P⋅M/A-M
+*mer type of perrock are
+Example
+1 D.r. Murthy in coming..
+Sentence
+1) Dr Murthy is coming.
+not a BDM
+He is available
+by
+5 P.M.
+2) He it available by 5P.M.
+2
+VARDHAMAN
+Q.No.
+2) Digital Number
+Gample
+pi= 3.14.
+here The period is not a
+"
+BDM
+The value of pi is B-14. We use in probleme.
+Sentences
+1) The value of Di il 3.14.
+3) We use in problems.
+a) Ellipse (....)
+Fample
+Ram said.... Atten he left. *Ellipse. it also not a period
+Sentences
+1) Ram said....
+a) then He left.
+4) Quater & Brackets
+* Quates also not a Bandaries.
+Example
+Ram said that he is good at cricket, but not in
+Sentences
+babbadi.
+" Ram said that "he is good at cricket
+2) but not in leabbadi.
+VARDHAMAN
+2
+Q.No.
+PARR-B
+Structure of Documents
+* it is also known as Morphological andlycic.
++ structure of Documents saque the internal
+composition con internal words with suffix,
+prefix, Stem (rooks etc....
+Example
+unbelivable
+prefix
+un
+Stem belive
+suffèx+ble.
+* different challanger in the structure of word.
+2) inflectional variation.
+* Inflectional variation has different words
+with one stem word.
+Ext run, runs, ran, manning.
+challengel- the Stem word.
+2) Derivational Morphorlogy.
+* Derivational Morphology showe the different
+parte of speech by adding supside of prefix.
+Ext
+happy happiness
+in
+Verb
+houn
+12
+12
+VARDHAMAN
+Q.No.
+5) Ambiquity
+Single word kor sentence has multiple meanings.
+Example
+"I went to bank"
+He're bank. reference to
+" for wifchow mony
+2) To see the water."
+(4) Irregular forme
+* In English
+Example
+*There
+we have many irregular forme.
+gocalent
+is no
+(NO, P-O-S)
+5) compound words
+prefix and suffix to the words.
+#combaining Two are more words.
+Example
+Snowball, rainfall
+* Here Two ward are combined.
+6) Non-Standard Language
+*Social media, charts, youtube.
+# we give short forms the system will understand
+94
+Ext. "I luv 2day!
+love
+today.
+13
+VARDHAMAN
+Q.No.
+5) shift Redence parking.
+stata
+Sta-ala
+s+(a)
+string "a-lata)"
+Stack
+Input
+Action
+B
+9-(a+a)
+shift
+-(a+a) $
+Budesce shift
+00
+(ata) $
+Shift
+a-l
+9+9)$
+Shift
+a-(a
++9)$
+Shift
+a-la+
+9)$
+Shift
+a-Cata
+1$
+Reduce stata
+9-198
+2$
+Reduce sta
+9-19
+Shift
+a-(a)
+$
+·Reduce s+(a)
+9-88
+$
+Rederan sta
+919
+$
+•Reduce stara
+S
+04
+$
+VARDHAMAN
+Q.No.
+6) CFG
+9843
+A+AA
+1048
+Shing = abba
+8+4
+1
+4
+3
+میں د
+Staa
+AS
+3
+e
+S
+07
+4
+A
+A
+1
+S
+(1/1) = (a/a) = a = S
+(2,2) = (b,b)=b=A
+62)= (171) (212)
+SA
+(4343)
+(313) = (bib)=b=A
+S
+(434)=(aa) =α=S
+(2/2) = (212) (313)
+(13)-$128
+A, A
+A
+(AAA)
+1/28
+12/8
+(01)/(
+(212)
+(2/4) = (313) (414)
+A,S
+SA
+=S
+(24)=273,4
+(2,4)=1284
+2/347
+(213)14
+1/294
+12864 128/4
+(01)/(214)
+(112) (14) (13)
+(22)
+Ais
+5,0
+=
+S.S
+A1$
+$
+$
+0
+р
+VARDHAMAN
+Q.No.
+7) strings
+"algorithm
+Blogarithm
+a) Jaccard Distance
+edo mno
+3
+85
+t
+J+
+h
+6
+3
+1
+6
+д
+omith
+m
+VARDHAMAN
+Q.No.
+shings
+") algorithm
+a) logarithm
+b) Edit Distance method.
+-
+0
+م
+A
+р
+5
+116
+0129 4 5 6
+11123
+28222
+993323
+434 32
+a
+To-
+t
+h
+m
+54 4
+655
++
+طا
+78
+45678
+9
+34 5 67
+34
+5
+6
+7
+34
+6
+7
+5
+9
+4323
+ ைன ை+
+766 65 4
+877
+504
+549
++ 800
+54 3 2 3
+4
+5
+3
+34
+76
+5
+3
+2
+3
+5
+4
+988 876
+The Distance =2
+a) Jaccard Distance (ngrame = 3)
+tet as Assume
+A→
+•algorithm
+Blogarithm
+50m
+بق
+7
+VARDHAMAN
+Q.No.
+* In Jaccard distance.
+we know
+J.D=ANBI
+IA OBI
+9
+"split the strings into (ngrame=B)
+ag/orithm -A
+log/ari/thm—B:
+LAMB/ = & (thm)
+-
+AUBI
+= H
+(alg, ori, thm, 10g, ari)
+D= 2
+= 0.4
+TD=
+= 1-0.4 = 0.6
+8
+VARDHAMAN
+PARQ-A
+Q.No.
+a) α) personal assistant using spach recognition
+i)siri
+a) Google lene
+b) mouse mice
+Singular
+Prulur.
+* This process it known as functional Morphology.
+* and also a Descriptive analycie / Morphology.
+nocen Adjective
+(c) lemma:
+* lemma is a root/stem word.
+* By checking meaningfully
+Dictionary word (p-o-s).
+are
+gramatical in
+Example
+Study
+1
+Studies → study.
+d) "International"
+*
+morphology is splitting internal coords. I know
+ar morphology.
+Stem ration
+prefix inter
+Suffix al
+VARDHAMAN
+Q.No.
+e) Syntax?
+*+ word with gramatical is known as
+in dictionary words (p-ors)
+Syntax
+4
+• By seeing
+Ext
+Stemming
+lematizg
+beautiful beauti
+Semantic :-
+- beauty
+that shows and explain the meaning of
+Sentence..
+Ext Ram is eating a Mango.
+Meaning & Here Pam is performing an action.
+action - eating Mango.
++) approches. in treebanke
+1) grammer (Dictionary words.
+2) parte of speech.
+9) Shift - Reduce parking.
+my in cyk algorithm the dart
+parsing
+achives
+the nutt values and given Grammer valuee
+10
+ob
+VARDHAMAN
+Q.No.
+i) "GOOD
+Go/00
+})
+GotAQ
+2) GOAD.
+-
+-
+D= ANB
+AUB
+A
+ngrams=2
+B
+1
+F
+= 0.99
+1) when the same letter found take
+diagonal value
+2) If not check the besides, dogonal, up. Value
+which one is less (minimum) add +I and
+write.
+11

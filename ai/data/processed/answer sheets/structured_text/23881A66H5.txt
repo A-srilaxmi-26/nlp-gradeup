@@ -1,0 +1,33 @@
+===== PART A =====
+
+1a |  Alexa and Siri are two examples of personal assistants using speech recognition.  Insert  $ $5-Cata ور $5-ts $5-(5 $5-(s) $ $5-5 $ $5 $ Shift '+' Shift'a' Reduce ata (s→ata) Shift')' Reduce (s) (a) sa S→ (a) Reduce S-S 5-a ssa-a Accept Q.No.  Ngrams = 3. algorith ogarithm m Jaccard Similarity = AnB = 1 = 0.33 8 AUB 3 Q.No. Jacard Distance = 1-JS = 0.67  Sentence tokenization -b) word tokenization ii) Parts of Speech tagging :- It is used to classify the words into their respective. part of speech. It also classifies words. a deeper level like types of verb or on nouns. iii) Text Structure analysis :- It analyses how titt different parts of the document are connected to each other. iv) Named Entity Recognition :- It identifies about whom the text is about Ex:- a person, organization, etc. 10 10
+
+1b |  The linguistic process that changes singular. to plural is syntatic analysis.  Delete  List of operations required :-
+
+1c |  Lemma is the smallest unit of a text which has a meaning of its own. It plays a vital. role because it is the base from which further process and analysis takes place.  Update 3 Q.No. PART-B
+
+1d |  Stem:- Nation preffix:- Inter Suffix:- al
+
+1e |  In NLP, Syntax refers to the and grammar of a Word Structure Sentence where as Semantics refers to the literal meaning of the words
+
+1f |  Constructive and discourse analysis 2 Q.No.
+
+1g |  Shift Reduce parsing uses. to process input symbols. a stack and buffer.
+
+1h |  The CYK algorithm checks whether an input member of the given grammar String is d or not. It does this by using chart parsing
+
+1i |  S₁ = "GOOD Ngrams = 2 S₂ = GOAT Jaccard Similarity = AnB. = AUB उं = 0.33 3 Jaccard Distance = 1-5521-0·33=0·67  used to check when a change in the topic has occured in a large amoun of text. It is used for various purposes. like text summarization, document classification, etc. There are various boundary detection. methods. Some of them are:- Keyword based detection :- It involves the usage of keywords and key phrases to detect a change in the topic. The words. can be domain specific or general. Ex:- "However", "Another way', etc. сто ii) Jeum frequency and Inverse Document Frequency LTF-IDF) In this the TF-IDF Scores are calculated. A sudden increase denotes a topic boundary and sudden decrease. denotes a topic shift iii) Cosine calculation :- The cosine of various Q.No. iv) Segments in a text are calculated. There is a topic change if there is a sudden drop in the score. ML an based methods:- It is possible to train ML model using supervised methods. to predict when there is a topic change. by using a binary classifier. sentences v) chistering :- clustering algorithms like. K-Means can be used to group belonging to the same topic together. There is a topic shift every time a new cluster is formed 5 Q.No.  Insert = 0 2 ii) Delete = 0 iii) Update = 43 L 0 Gr A 0 2 RIT HM 3 4 5 6 78 R A 6 1 G2 0 DO w L о 0 - 3 ΑΓ 1 2 3 3 5 mm 02 GA 3 R 1 4 56 1구 I H M 78 45 6 7 HF I 5 J5 ५. L2 2 3 2 G3 T 6 04 H IM Z R5 d 3 J 2 M 8 I 6 T7 68 3 544 6 5 5 5 7666 233 2 3 3 4 JMMJ J 4 45 6 7 3 45 6 45 4 4 JM MJ 3 4 34 65J it it 78 Do 88 q 8 7 8 6 7 5 5 4 34 5 6S 8 7 7 7 구 H M9 Final answer = total number of operation Distance = 3 (3 update insertion 6c 96 5 43 4 54 3 Q.No. EXTRA  Tokenization :- It involves dividing the text into individual tokens to perform further analysis. There are two types:-
+
+1j |  There are three operations in edit distance method:-
+
+
+===== PART B =====
+
+2 |  The performance of approaches in structure of documents are:-
+
+4 |  Topic boundary detection methods are
+
+5 |  Given grammar :- Sata s-a-ala S→ (a) String input = "a-(ata)". Stack I/P Buffer $ a-(ata) $ $a -(ata) $ Operation shift 'a' Reduce as $5 -(ata) $ Shift'-' $5- (ata) $ Shift' (' $5-C •ata) $ shift 'a' $5-(a +a) $ $5-Cat
+
+6 |  Given G = (V, T, P, S) Productions are SSA AAA sa Ab 1234 Input string = abbb H 3 2 42 1 S S S S For (1,1), Str = a 2 A A A 3 A A 4 A For (1,2), Str = ab a b S UA Derived by s For (2,2), (3, 3), (4, 4) Strab Derived by A =) SA, derived by s. For (2, 3), str = bb. b b A UA = AA, derived by A. For (3,4), Str=bb b b A UA = AA, derived by A. 7 Q.No. For (1, 3), Str = ab a b S UA = SA, derived by 5. For (2,4), Str = bb. b b AUA = AA, derived by A For (1,4), Str = ab a b ·SUA = SA, derived by S Because all combinations are valid, the given string is a member of CYK 7 Given, String 1: algorithm. String 2: logarithm
+

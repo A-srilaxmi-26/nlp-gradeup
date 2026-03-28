@@ -1,0 +1,380 @@
+VARDHAMAN
+Q.No.
+1)
+START WRITING FROM HERE
+Part-1.
+a 1) Alexa voic assistant
+Ars i Gole Chat
+voice assistat
+b) inflectional Morpholo97
+Ars
+с
+Lemma Play
+a key role to understad
+formation of strings and.
+Ans: the formation
+identify Patterns
+d) Stem: National.
+Arsi Suffix al.
+Prefix & inter
+e i) Syntax means the actual
+Structure.
+Ars of sem sentence based on grammatical
+rules.
+ii) Semantic Means.
+the actual meaning
+of sentence
+is being used
+f)
+Peen tree. Penn tree.
+cs) Multiple defendency.
+2
+VARDHAMAN
+Q.No.
+g Shift - Reduce. Parsing algorithm uses.
+• ars) Stack and buffer
+h) CJK algorithm is used weather.
+as: the string accents the distrobatice
+when they vary and given string identity.
+'Go' 'bo'
+i)
+Good =
+onst Goat =
+1
+'Go' '09"
+od
+'at'
+AAB = 1, AUB= 5 = AMB/AUB= 1/5=0.2
+1-(AMBLAUB) - 1-0.2= 0.8.
+» Jaccord distance is 0.8..
+j) There
+are
+ons Edit
+three onerations used in.
+Distance Method.
+i) Insertion.
+ii) Deletion.
+iii) substitution.
+3
+VE
+VARDHAMAN
+Q.No.
+6
+ong
+Choice
+Given String: abbb.
+Productions:
+S-GA
+A-71A.
+5-79
+2
+3
+NMJ
+A-b
+دی
+S
+A
+A
+A
+(1,1)
+bbb=
+순순순=
+4.
+2 34.
+3
+S
+24
+A
+A.
+A
+I
+S
+=
+9=
+579.
+(2,2)=
+b=
+A->b
+(313)=
+b =
+A-b
+(414) = b =
+A->b
+(112) = (1.1) + (2,2)= S+A=. SA
+(S-SA)
+(213) = (2,2) + (3,3)=A+A-AA
+(A-244)
+(314) = (3,3)+ (4,4) = A+ A- AA
+(A-AA)
+12
+VARDHAMAN
+Q.No.
+(113)=(1,1)+(2,3)/(4,3) + (3,3)
+(111)+(2,3)= S+A =SA (S-SA)
+(112)+(3,3) = S+A = SA (S-SA)
+= S/S = S
+(2,4)= (2,2)+(3,4)/ (2,3)+(4/4).
+(2,2)+(314) = A+A = 44 (4-744)
+(2,3)+(44)=A+A=AA
+12
+A14
+(4-44)
+A
+(114) = ((11)+(2,3,4)/ (112) + (3,4)
+=S
+J (113) + (G,W
+SS IS
+-The above string is member.
+of given grammer.
+13
+VARDHAMAN
+Q.No.
+2)
+Part-B.
+ans The Performance in the
+Structured
+documents is neccessary in NLP where
+the Machine
+the entire
+i) It
+into
+cannot understand.
+Corpara.
+is first framed and divided
+headings section.
+ii) understanding of the. Text section.
+quotation symbols, Abbrevation.
+for what is it and checking weathere
+it
+is
+a valid
+Abbrevation or Not
+iii) Parsing in structure of document
+May a key role
+of deriving them
+into the Morphemes. and understand
+annly a
+Suitable Morphology.
+The Structure of documents in. NLP.
+have appraches.
+1) Document Preprocessing.
+2) Text Preprocessing.
+3) Syntay Based.
+4)
+Semantic analysis.
+5)
+Vector featurizing..
+1) Document Preprocessing:
+i) The actual Document is given.
+to
+Process and
+4
+understands.
+VARDHAMAN
+Q.No.
+the flaws that existed in the.
+Document.
+11) Before
+preprocessing it converts.
+into tokens to understand.
+2) Text Arenrocessing
+i) Text Processing is to'
+understand.
+from the sentences
+the Chunks.
+the actual text
+it
+made into
+ii) After making them into Chunks.
+few techniques like tokenization and.
+Pos (Parts of speech) tags.
+3) Syntax Analysis;'
+1) Checking of the Actual grammatical.
+Structure of sentence and the existed.
+Sentence based grammatical Syntax
+4) Semantic Analysis;
+(1) Semantic Analysis is to understand the
+indenth meaning of Sentence and intention.
+of the Sentence
+topic
+of a
+5) Vector featurizing:
+i) words are made in the vector formats.
+like 1) Bed-worth 2) context analisis
+3)Anagrams
+5
+VARDHAMAN
+Q.No.
+3 1) unification Based Mornhology is.
+ans: a tire of Morphology that underst
+Patterns of
+and
+and analyze
+the word.
+ii) unification Based Mornhology is
+it understand and analyze
+the
+words and combine the features
+of the word.
+iii) Its main functionality is to
+Join the features.
+how they
+are related as word based on
+the Grammer of the language
+iv) The words that are combined
+features need.
+Correct
+'
+to be syntactically
+U) when the features have a relation-
+Shin of Parts of speech (or) linguistic
+then they are Syntactically correct
+other wise they will generate an
+error
+6
+VARDHAMAN
+Q.No.
+Advantages.
+i) features. relationship.
+ii) Easy to implement on Chunks.
+iii) In a structured format.
+Dis advantage.
+i) Commex task to make call the
+different words. which are not.
+related
+ii) Accuracy Issues occures.
+Exam Mest
+1) ["He", "run's"]
+i) He is ce
+verb
+Pronoun and runs is a.
+Pronoun+ verb = sentence
+iii) combines and forms He runs.
+2) ("A", ["a", "cycle"]
+i) a is an
+Preposition.
+ii) Cycle is a object.
+iii) a cycle..
+7
+VARDHAMAN
+Q.No.
+4
+Tonic Boundary detection is when
+asi a tonic made into Chunks.
+and able understand the entire.
+tonic by
+Sentence to line and
+word.
+line to
+i) Toric Boundary detection 13.
+when two tonic merge
+to
+in
+ал
+and
+inarrropriate.
+Manner.
+to classify
+Making them
+there are
+used pew techniques.
+1) Rule-based. analysis.
+2) Machine-learning based. analysis.
+3) Neural Network Based analysis.
+1) Rule-based analysis..
+i) Rule-based analysis. is the
+technique that used.
+based on.
+the rules of grammaticals and
+these rules helps. understand.
+the framing of sentence and.
+When
+to
+start
+atonic
+ii) It commetely follows Synted
+based
+on Dictionary rules.
+*
+VARDHAMAN
+Q.No.
+Advantage
+1) Follows dictionary.
+ii) more suitable for structured topic.
+Disadvantage.
+i) Commex if the tonic was discourse!
+ii) Accuracy is less.
+Machine Learning based;
+1) Machine Learning based analysis.
+follows the labeled formeds and.
+Predefined rules.
+11) It analyze but only by patterns.
+and labelled formats
+Advantage
+1) Good for more data.
+ii) Immediate understanding patterns.
+Disadvantage
+i) predefined formats need to be.
+Correct
+ii) Challenging task to understand.
+the Ambiquity.
+3) Neural Network based.
+i) Analysis based on Networks that
+Clearly identify the patterns and Commex
+relation Shins!
+Advantages.
+1) More useful complex tasks.
+9
+VARDHAMAN
+Q.No.
+ii) more precision and Accrsccy
+Disadvantage.
+i) only suitable for large and complex
+text
+(ii) More Computation cost.
+10
+10
+VARDHAMAN
+Q.No.
+5) Given Productions.
+•ans; 5-> ata
+S->a-ala.
+S-> a..
+Given String
+"a-(ata) =
+Stack
+Input
+Action
+ई
+a-(ata)
+Shift a
+a
+इ
+-(ata)
+Shift-
+13
+ज्ञ
+(ata)
+Shift C
+a- CZ
+a+w
+Shifta
+9-19 2
+इ
++a)
+Shift+
+a-Cat &
+Shift a
+a-Cata 2
+2
+Shift)
+a-(ata) 2
+Redule SG
+S
+empty
+Shift Reduce algorithm accents.
+the string
+reaches at
+a-(ata). and stack.
+S symbol
+11

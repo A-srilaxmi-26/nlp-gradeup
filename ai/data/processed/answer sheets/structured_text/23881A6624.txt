@@ -1,0 +1,27 @@
+===== PART A =====
+
+1a |  The Examples of personal assistant using ".  Shift a $s-Ca+a , shift) $s-(a+a) Reduce ata - The string is not accepted.. 5 Q.No. 6 G = (V,T, P. S) S→ SA AAA 519 A→b String = a bbb Using parsing parse tree. a S S b .. The string is accepted by the grammer. 6 VCE Q.No. Tepis boundary detection. + Finding the Methed! boords and the sentenced in the document ase very Understand what exactly the meant. essential to sentence In boundary detection Method is to understand the sentence from the stast to end. It identifies. the sentences where the punctuations are used like. (.,,,·%.). ②It should be aware of Abberivations. - It uses understand depths. Machine learning models to in it. uses Deep learning model. It even More grip on the used How tokens ' all. Context. to get It Understands where the stop words are are tokenized and. - It Understands where the full stop (•) is used so that th it is the end of the sentence. Q.No. and of the sentence the next sentence the start with starting. should be capital. Like after the full stop (.).. This is the briett information about the sentence boundary detection. Method. (2) The performance of approaches. in structure of documents are, -The document first converts to Софі Futo to bens like a paragraph. -1 Corpus is + This Corpus is tokenized - These tokens. are called 1. preprocessed that is Text preprocessing. In Text preprocessing & Stopwords will be removed.  J(A,B) 7 1A0B) 1Al+IB|-|AB) 5 9+9-5
+
+1b |  The process 4 mouse" to this that changes the singular noun its pheral form "mice", process is called Morphology. and the meaning of  Edit distance Methed, There are three operations in Edit distance method. ①Insertion. ①Updation. deletion. 10
+
+1c |  It helps us to understand the sentences & it gives the root node of the word and it gives the meaningful word. It is slow but it is smart.
+
+1d |  Given, International + International stem nation affix: Inter. Q.No.
+
+1e |  Syntax: It Understands the grammer 아 the sentences. Ex:- The Agra goes. to poonam. This sentence doesn't make Semantics: It understands the meaning. any cense.. of the sentence. Ex' I see a man in the telescope.. to syntax analysis
+
+1h |  The Given input belongs to that or wat can be grammer found out buying CYK algorithm Not only this chart parsing. passing techniques to to that grammer find or not. there even the more input belongs Q.No. LAMB)
+
+1i |  JCA, B) = (AUB) از Pet [A+B - Anel A' 'GOOD' ' B =) GOAT' 4 4+4-4 1 - - The operations in Edit distance Method. are, 1. Insertion
+
+
+===== PART B =====
+
+2 |  speech recognition are, Alexa Siri ( Mac or iphone)  RMT (Right Most Derivation). 9) Shift utes a stack and butter Reduce passing. to process input symbole.  deletion  I stemning. - It cuts the worde have I randomly, and it doesn't any grammer.  Syntatic and lysis.  → 710.30
+
+3 |  Updation. Q.No. 5 PART-B Given, b= (V,T,P,S) Production rules are, sata Sarala ¾ (a) "a-(a+a)" stack Input Actions $ $ ---- a-Ca+a) shift a Reduce -(ata) shirt $50 -(a+a) shift- Cata) shift C $5-5 a+a) shift a $s-ca +a) Shitt t $5-6a+ 1  Lemmatization. - It cuts the words with smart grammatically. Q.No. Then t. phases of Nep are Lexical analysis of 5 types.  Semantic analysis 4 prametic analysis
+
+4 |  The two main appreaches. used in tree banks. (Left Most Derivation). 1. LMT
+
+5 |  discourse analysis. are the phases of NLP The performance approaches exfare, M. It is difficult for the machine the Sange word. but the different meaning. - Homonyms. - Ambiguty: swords have more than ove itater pretation is called Ambiguity. Lexical Ambiguty, Syntatic & somatic the types of Ambiguity. informal words which Ambiguty are → collisi slang: 34 is that dictionary doesn't. at These are also called. NLP! Contain. as phares of there are the steps for the performance offs approaches in structure. of documents. Q.No. ①Güven, A = algorithm B = Logarithm
+

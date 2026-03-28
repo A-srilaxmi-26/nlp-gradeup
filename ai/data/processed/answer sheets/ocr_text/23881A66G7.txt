@@ -1,0 +1,277 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+PART-B
+6 Given
+G = (V,T,P,S)
+SSA
+AAA
+S→a
+A-b
+4
+1
+S
+3
+MS
+S
+ما
+String
+2
+1
+2AA
+3 A A
+4A
+(1) = a ->s
+(2,2) = b
+A
+(3,3) = b A
+(44) 26-A
+A
+(1,2) = (1,1)+(2,2)
+SA
+SA-S
+(23) =) (22) (3,3)
+A A
+4114
+2
+S
+abbb"
+Sting length = 4.
+VARDHAMAN
+Q.No.
+(3,4) => (3,3) (4,4)
+K
+A. A
+AA-A
+(1,3) =) (11) (3) U (1,2) (3,3)
+S
+A
+SA
+USA
+SA
+SAS
+(2, 4) =) (22) (3,4) σ (2,3) (4,4)
+(2,3)(414)
+A
+U A A
+AA UAA
+AAA
+(1,4) => (11) (24) (12) (8,4) U (1,3) (44)
+S A
+USA
+SA S
+(114) 56
+USA!
+... the given string is member of
+given
+grammar.
+VARDHAMAN
+Q.No.
+3. Operations. in Edit Distance Method's
+(1)Insertion
+(Deletion
+(in) Subsitution.
+12
+VARDHAMAN
+Q.No.
+5.
+Given
+Sata
+Sa-ala
+57(a)
+String:- "a-(a+a)
+Shift-Reduce parsing
+Stack
+Inputshing
+Action
+$
+a-(ata)
+shift
+фа
+-(a+a)
+shift
+$9-
+(ata)
+shift
+$a-C
+ata)
+shift
+$a-Ca
++a)
+shift
+a-Cat
+a)
+shift
+$a-Cata
+reduce stata
+$a-(s)
+$a-(s)
+Shift
+error
+.". The string is not accepted i, error,
+4
+2
+VARDHAMAN
+Q.No.
+4. Topic Boundary detection method
+.
+.It is a method of which detects the ends.
+of a topic and starts of another topic is called.
+Topic Boundary detection method. In a text.
+Emportances
+• It is importance to sumamantation.
+used to Text normalization.
+• Can access data properly.
+Techniques
+lexical similarity
+a) It is a
+- similarity of which when two
+different sentences have same words, the
+machine will include the sentences as
+a Same
+topic.
+*Topic modelings
+I defect the boundaries by using
+Some model like LDA.
+→ using specified models the topic boundary
+is detected
+VARDHAMAN
+Q.No.
+Segmentation
+->
+Segmentation is where the model for
+machine finds some pattern design wit and
+notify them with numbers like no. of words
+- It uses the design patterns to detect
+topic boundary
+Machine learning..
+→ Machine learning uses specified stasticstical
+algorithms and models to detect boundaries.
+of the topic.
+uses Machine learning models.
+6
+1
+VARDHAMAN
+Q.No.
+Unification based morphology's
+Unification based morphology is type of
+morphological model, that tells what is
+text or words formed in
+by take features.
+Feature structures
+The words.
+a
++ sentence of NLP
+are formed by using some
+was: past tense, Singular: Number
+features like, (tease, number)
+Ex
+Unification
+Unification is combination of two features
+and abort if unification fails.
+will was, future: past (fense)
+unification fails.
+Morphological tulest
+# follows some specific rule that should give
+a proper word formation in the end.
+EX: Agra vists pune.
+(no meaning)
+Unification fails!
+.. unification based morphology
+seses morphological
+mikes to form and features to form words.
+in word structures
+7
+VARDHAMAN
+Q.No.
+2. performance approaches in structure of documents.
+It is important to structure a document
+of text for easy classification and understanding.
+The text in side the document should be
+Structured
+more performance of
+the more structured the
+feasiablity is given to a document
+There are
+4 types of performance approaches
+(1) Rule Based approach.
+() statistical approach.
+(74) Maching learning approach.
+(IV) Neural network approach.
+(1) Rule-Based approach!
+- follows some specified rules while documenting
+group of words text
+→Machine can only only understand specific
+format of sentences.
+→ It can think beyond, it is rule based in, fixed
+()stashashical Approach &
+uses statistics and probabilites in the
+Structure of documents.
+·
+→ Mathematical equations are used to format
+the structure of documents.
+8
+VARDHAMAN
+Q.No.
+(14) Machine learning Approach
+→ It can perform
+more accuracy and in
+a shot period of time.
+→ uses machine learning models,
+→used for low-label task of data.
+(IV) Neural Network approachs
+I used deep learning to structucte the
+document in a format.
+- very complex in nature, time consuming
+- gives very high accuracy..
+VARDHAMAN
+Q.No.
+PART-A
+Alexa, siri, chatbots, cl,____
+b)
+Unification morphology
+c) lemma is a key word of lexemes.
+Ext run, runs, running.
+run →
+(lemma).
+The temma plays a vital role because it is important
+of the key root word to understand the meaning
+of sentence.
+International
+Prefix Inter
+root stemnation.
+Suffix-al
+Syntaxt It is a set of word formation and
+Structure of sentences of rules in NLP
+sementic's somentic is understanding the real
+meaning of the sentance
+in NLP
+10
+VARDHAMAN
+Q.No.
+f.) (i) consistency's
+It is representing the sentence structure in
+consistents of phares i.c., (NP/VP, PP-)
+(ii) Dependencys
+It displaying of the relationship
+between the words of a sentence
+gf shift Reduce parsing algorithm
+Cyk algorithm achive in chart parsing (or)
+Hypergraph because it uses.
+dynamic programming
+in parser to check whather "the string
+Stasalistise the grammer (or) not
+:) "GOOD", " "GOAT
+(ngrums=2)
+A= (Go,00,0D), B= (GO, OA, AT)
+Az
+Ja card distance = 1-
+АЛВ
+AUB
+ACB
+= |
+• J.D= 1- $
+AUB = 5
+=1-0.2
+JD = 0.8
+11

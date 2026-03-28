@@ -1,0 +1,556 @@
+VARDHAMAN
+Q.No.
+1)
+START WRITING FROM HERE
+PART-A
+a) Two examples of personal assistant using speech recognition
+are
+:) Chatbots : Chafgpt, Gemini, etc.
+ii) Translation: Google Translate..
+i) Question Answering: Alexa
+b) The linguistic process that changes the singular noun
+"mouse" to Plural" mice" is called as "functional
+Functional morphology is based on
+and hemistics. Hence, when singular
+Morphology".
+functions
+mouse is given plural (mouse) = mice is outputed.
+c) lemma:
+A
+Comma
+is
+the
+group of
+all possible
+a
+single root word called lexiemes.
+Structures of
+In linguistics definitions it is
+identity the form of
+very
+important to
+each word. Hence, lemma
+helps in linguistics definition by moviding the
+Structures of
+the base/root word.
+2
+VARDHAMAN
+Q.No.
+d) International-
+"Inter" + "Nation " + " -al
+Prefixe
+is "Inter-"
+Stem
+is "Nation"
+Soffia
+B. "at".
+e) Syntax:
+Syntax is defined as
+the
+structure or formation
+of the sentence.
+Semantic
+Semantic is
+the
+actual meaning i..., grammar
+of
+the
+sentence.
+f) Syntax Analysis
+i) Generative Approach.
+77) Dependency Approach.
+g) Shift Reduce
+a stack
+h)
+Parsing is the algorithm that uses
+aud
+buffer
+to
+process input symbols.
+CYK Algorithm achieves the reasoning wether a
+string is a part of the grammar of a
+through chart parsing.
+or not
+3
+Language
+VARDHAMAN
+Q.No.
+a)
+Given
+A: "algorithm"
+B: " logarithm"
+ngrams = 3.
+Asalg, Igo, gor, ori, .it, ith, thmy
+Bs.& log, oga, gar, ari, rit, ith, thrmy
+AnB = { <it, ith, thmy - 3
+AUB. {alg, Igo, gor, ori, it, ith, thm, log, oga, gar, arily
+Jaccard Distance =
+b)
+A: "
+algorithm"
+B: " logarithm"
+1AUB1
+= 11
+=
+3 ~ 0.272.
+11
+STEP 1: According to
+A substitute a in
+place of I and 1 in place of a in B.
+A: algorithm
+B: aogleithm
+12
+VARDHAMAN
+Q.No.
+STEP 2
+4
+Substitute I in place of 。 and o in
+place of 1
+A algorithm
+Bc algorithm.
+The word it can be converted into B by
+doing
+3 edits.
+4) Topic Boundary Detection:
+.
+.
+In the corply there.
+are
+multiple documents,
+and each document contain different paragraphs,
+Sentences, words with different meanings and
+· context.
+In order to identify the different topics or
+context change
+techniques
+>
+topic boundary deletion
+are used-
+Topic Boundary Defection help in analyzing
+the
+contextual shifts, topic changes and
+content switches
+in the given text.
+13
+VARDHAMAN
+Q.No.
+.
+.
+• Topic Boundary Detection.
+and
+is highly powerful
+text summarization,
+helps in applications like
+Iteading detection, question answering, etc.
+There are
+which
+are
+many types of topic boundary defection
+used according to the type of
+data present, requirements, constraints and more.
+Some of the commonly used topic boundary delection
+techniques
+are!
+Keywords
+ii) Supervised Learning
+TS Clustering.
+1) Keywords:
+.
+for every topic there.
+are certain keywords
+which highlight the characteristics of that
+topic.
+Hence, finding these keywords help analyze
+wether
+the
+.
+text entirely is of
+the
+Same
+context
+Dr
+if there are
+.
+multiple context-
+• In this way key words help in topic
+boundary detection.
+14
+VARDHAMAN
+Q.No.
+if Supervised Learning:
+>
+"
+Supervised learning is
+a type of
+machine learning where
+is labelled.
+the input data
+In this method we first train the model by
+giving labelled data
+and
+feature subsets.
+By analyzing the features for the input.
+the model trains on the data.
+• When the testing input sample is given, it
+easily soits different topics based on the
+previous data.
+iii) Clustering:
+Clustering is also a machine learning technique
+the data points are divided into.
+where
+different clusters.
+The clusters are made based upon the
+familiarity, distance and same pattions.
+when
+a
+it forms
+where
+document or text is given,
+n
+groups called clusters.
+each cluster has topics of the
+15
+same domain.
+VCE
+VARDHAMAN
+Q.No.
+ngrams: 2.
+:) Given "GOOD" : 'GO','00'; 00'
+-
+>> 'GO', 'OA', 'AT'
+1
+"
+GOA7
+"GOOD"
+2
+"GOAT" = { 'GO'Y 2 1
+"GOOD"
+"GOAT" : { 'GO', '00',' OD','" OA', 'AT'}
+5
+Jaccard Distance =
+TAOBI
+3
+1 = 0.2.
+1AUB1
+5
+3) Different Operations in Edit Distance method are:
+:) Insertion
+i) Deletion
+TH) Substitution.
+VARDHAMAN
+Q.No.
+PART-B
+2) Performance of approaches in structure of documents!
+In
+order to
+measure the performance ;.c.,
+the quality of the
+Structuring of document
+approach used in the
+J
+certain approaches.
+as
+used.
+These approaches.
+which are used to measure
+the performance are called as
+metrics.
+There
+are
+many
+metrics which are used based
+on the different types of tasks performed.
+The
+most
+common performance mehics are:
+:) Accuracy
+ii) precission
+in) Recall
+iv) Fl Score
+MSE
+vij MAE.
+:) Accuracy's
+•Accuracy is the
+mckics
+to
+basic
+or commonly used.
+measure
+the
+standard
+model
+Performance of the
+5
+VARDHAMAN
+Q.No.
+Accuracy is the
+total
+the values.
+number of positives.
+out of
+all
+Accuracy:
+Total Positives
+Total values.
+ii) Precision:
+.
+Precision
+Can
+be
+be defined as
+the
+fraction of all the True, positives among
+the predicted positives.
+Precision=
+TP
+(P+ PP)
+iii) Recall:
+Recall
+is defined as the fraction of
+all the
+True Positives.
+among
+Actual positives.
+Recall: TP
+(TP+AP)
+the
+iv) MSE:
+MSE Stands for Mean Square Gror.
+(1.9.03
+6
+VICE
+VARDHAMAN
+Q.No.
+As the
+mean square
+of average
+name itself suggests.
+emor
+რა
+the measure
+values
+and
+the expected values..
+sommed difference of savares of actual
+MSE =
+n
+where
+y
+yi Actual output.
+-s predicted output
+n
+No. of input values.
+v) MAE:
+• MAE stands for mean absolute error.
+Mean Absolute
+error is the average of
+the absolute difference between the
+achal
+outcomes and the expected
+outcomes.
+n
+MAE= 1 & \xi - 41
+vi) F1 Scores
+n
+• F1 Score
+B
+the
+harmonic
+mean
+of
+Precission and
+Recall.
+7
+VARDHAMAN
+Q.No.
+5) Shift Reduce Parsing.
+Given -
+8-sa ta
+sa-ala
+3-(a)
+String- a-Ca+a)
+Stacke
+Input String
+Activity
+$
+a-(ata)$
+Shift a to stack.
+фа
+-Cata)$
+Apply production Sa
+$5
+-Ca+a)$
+Shift
+-
+to the stack
+$5-
+C9+0)$
+Shift ( to stack
+$5-C
+ata) $
+Shift a to stack.
+$5-(a
++a) $
+·Apply production s-sa
+$5-151
+taj $
+Shift + to stacke
+45-15+
+a)$
+Shift a to stack
+$ 5-(Sta
+اور
+Apply production s-sa
+કે - (55
+>$
+Shift to stack.
+8
+VARDHAMAN
+Q.No.
+$ 5-(5+6)
+$
+Apply production sara
+$5-(5)
+Apply production s-s(a)
+$5-5
+$
+Apply production s-sa-a
+$5
+$
+Terminal node returned
+GND.
+6) CYK Algorithm.
+Given -
+555A
+String
+-
+STEP 1:
+A-AA
+s- a
+A3b
+abbb
+1234
+1
+2
+3
+4
+for
+S
+A
+3
+A
+4
+Pos (131) 75-39
+A
+(21237
+A35
+pos (1,2) (11) (2.2).
+S
+A
+productions SSSA; sb.
+9
+VARDHAMAN
+Q.No.
+Step 2:
+4
+Step 3
+Step 4
+$
+5 S
+2
+7
+A
+3
+4
+A
+3
+4
+A
+Pas (213) - (012)
+A
+(313)
+A
+production A-SAA
+-
+2
+3
+2
+5 5
+4
+3
+4
+A
+A
+A
+P
+Pos (3,4) (313)
+C4,4)
+P
+Ր
+production A-SAA
+S
+1
+2
+4
+S
+d
+3
+५
+A
+A
+A
+A
+10
+A
+VARDHAMAN
+Q.No.
+Ros (1;b) -(1,2), (2.32
+ち
+A
+production: S-SSA.
+and
+· pos(214) 3 (2.5) (314).
+A
+production A-AA
+A
+Step 5:
+L
+3
+4
+1
+S
+S
+S
+2
+A
+A
+A
+3
+A
+A
+A
+POS (194) (13) (2,4)
+S
+A
+production S-JSA
+Solution
+1
+"
+มา
+S
+2
+3
+4
+3
+S
+4
+S
+A
+A
+A
+A
+A
+11
+. The above shing
+is a part of the
+glien grammar -

@@ -1,0 +1,27 @@
+===== PART A =====
+
+1a | . Shift 7 S-Cata * 5-632 > 9 S-(S) " 10 S-(a) ' 19 S-S IL a-a 13 S Reduce ata-s Shift Redus ->a. Reduced-ss Reduce s,s-a-a. Redere a-a-ss accept +) Given that AIGORITHN LOGARITHM  Jaccard Method.. 7 Q.No.  Examples- D Alexa
+
+1b |  edit distance fen Methode. A l G 0 KIT H や 0 2 3 45 6 7 8 11 1 O ' 2 34 56 7 02 2 1 G 3 3 2 A 4 3 - 2 2 3 456 2 23 3 456 2 3 3 45 6 RS 4 41 3 3 ②3 4 J 6 I 6 5 5 I 4 3 ② 34 5 T 7 6 6 5 5 4 3 ②34 3 = 8 7 7 8 & top 20 7 & t 6 5 4 3 2 3 7 6 гу 10 9 .201 8 Q.No. * Port-A  Morphological Analysis. © lemma gives the .
+
+1d | D) Given that Sata s-a-ala S→ Ca) given string a-Cata) giv SNO stack in put Result ། a -Cata Jehleduce a-s ོ 2 D) . Similar min mening. Eg'- - Better - Good better tato another. words with Both having similar meaning. internation. set stem: internation. Affic = sprefix= inter Suffin = national. D) Good = (Go, oo, od) Gaat CGopabat)
+
+1e |  Import nitk.. im Q.No. +) Passfree, Phrases.
+
+1g |  The rave of the Parsing algorithm that uses a stack and buffer to Process input symbols •h). are shift reduce Parsing.
+
+
+===== PART B =====
+
+2 |  Structure of documentation: The group of Charactors or string or words Combined in the one particular doc with the Perfect grammare is thown as structure of documentation. Thure are several appro-ways to the performance of approuches in structure of documents. 1) Sentimental Analysis. (2) lexical analysis. (3) morphological analysis.  lexical Analysis- side. The Texts and word stand what the Will be divided to tunder- words are telling about by and by combination it will understand the the What it is This is known as lexical Analys is for Examplet I am happy. • "I", "am", "happy"  And it will words By the opposed the error. of the.  Google Assistant
+
+3 |  Morphological Analysist In the structure of documentation is very important for ward's Meaving's This is shown as morphological Analysis. ·4) Progmantion Analinis This Analysis will help. to what indication. for the pronoun of the sentence is known as Pragmantation Analysis. for Samples Ievant (that) there that is depends on before sentence. 3 Q.No.  The Analysis. things and gets Will cott into small Sumantic Analy the meaning for everything. like the process is known as  It prefients the. Connectionleht Words.  34) ી ન م ما -cata) Shift ST (a+a) Shift S-Ca ata) shift 5 S-Ca tag Shift 5 S-Cat
+
+4 |  Pragmentation analysis.  Boundary Detection Method:- this method which detects the Mis communicated, Crrot then Boundary will deted wi and it Will resolves the Method. This is method is known as Boundary Detection method. Key Points in the Boundary detection Method:- The detector will detect the errors. Phases of Natural language Process.  Non Prefines and suffeiner are not allowed. In this Boundary Detection method.
+
+5 |  Symentic Analysis.  Symentic Analysis:  This like method will whatsapp оле in Every app. instagram etc. Hence This all about the Boundary Detection, Method. то Q.No.  ") finding the mi Edit Distance Method:- It is also known as mimimum distance Method. among 3 abd with the mintl the diagnal number finding the min value. - and that min valve If the characters. Same will Come. 10 10
+
+6 |  Systematic Analysis.  Systematic Analysis! The Analysis will follows group of roles. to structurize the documents in like a horram. friendly This is known as systematic Analysis.
+
+7 |  Syntaric Analysis. These are are in structure the several of documents. preformances of approches. 1) Sentimental Analysis!- The Analysts of Group of words.. indicating that which type 2 Expression it is Q.No. in the documentation This is known as sentiment. al Analysis for Example: I am sorry. Hem Here the statement in Apologizing  Syntatic Andysin- The for the structure of documentation. needs the more sintax to happen the lawy of readable to the user That auglysin is thown. as Syntetic Analysis. Hence this is all about the performance of approaches in structure Morphology- of docoments. The Morphology gives the more meanings for the given words by the users the for each. have to different meanings This. word is Will known as Morpology. 4 Q.No. Unification Morpholoys unification of the The in a given sentence by user as unification Morphology. Morphologies of morphemes This is known. The morphology Cam be territory of words.. hold in the Meaningful. → The words W Morphology Will torokea break into Morphems. Morpheus The Morphens are the having similar meanings in words which are sentence This is known as tporphelys.. The unified morphology. Means that on one. word having several theaming. -lel me Explain with the Example in detailed. for example. Bauk -7 ATM Bank • River Baud. -> Blood Bank. 5 Q.No. Heuce This is all about the unification based. Morphology with an Example.
+

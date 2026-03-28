@@ -1,0 +1,520 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+Part-B
+3. Unification Based Morphology:
+Unification
+based
+morphology
+deals
+with Combining
+the
+words
+ot
+Sentences if they don't have.
+any
+Conflicts (1)
+of they matches..
+Morphology
+Creating
+different forms
+deals with
+of word
+using.
+unification-based.
+structure of words and...
+morphology looks after the sentences.
+morplumes.
+that don't
+have
+any
+conflicts Los) that matches ef
+Combines
+them,
+Ex: Card-A/ sentence A = past tense
+Card-B/ sentence B = present tense. x
+И
+at
+As the
+does not
+Sentences
+does not
+Combines the
+matches
+Sentences..
+and have conflects,
+Card -A/ sentence A = part tense
+card-B/ Sentence B: Part tense
+Both
+unification
+Cards matches of does not have
+any conflict,
+based
+morphology.
+combines the
+Sentences.
+Unification based Morphology helps mn.
+Natural language understanding and etc.,
+document analysis,
+VARDHAMAN
+Q.No.
+4. Topic Boundary Detection (TED):
+Тортс
+where
+the
+Identifying
+the
+part
+Boundary Detection
+topic has been changed.
+where
+deals with identifying parts.
+en Q
+given document.
+topic is changing from.
+one
+to
+another.
+It is Leke
+detecting the
+boundaries
+of each paragraphe
+of topic, where
+t
+from
+moves
+one
+Poent to.
+another...
+Generally, topic Boundary Detection is done.
+through the
+words
+Like
+on the
+other
+hand", "Besides",
+Coming to.
+the
+next topic" and
+so on.
+Techniques:
+1) sharing common words:
+It is
+a
+teclinique
+to detect
+the
+boundaries..
+10.
+It two
+a
+paragraphe
+stop sharing.
+Common
+words.
+with
+the
+other
+Sentences, topic boundwurtes.
+Can
+be detected..
+Ex:
+Peragraph 1
+desember
+about
+cricket.
+Paragraphe 2
+2> describes about food / dessents...
+It
+the
+Sentences
+Stop sharing
+Commen
+words
+about
+cricket
+lithe
+batsman, bowler, ruins, empere, feelding, Pitch,
+etc.,
+we
+Can
++dentify that
+the topic has been changed.
+VARDHAMAN
+Q.No.
+2) Machine - Learning Based:
+5.
+In this
+technique,
+we
+train
+Our
+machine learning
+model.
+how
+the
+topre
+changes
+with
+the training.
+data, our
+Model
+undustands
+the
+logic of it is well
+trained for testing.
+the
+model performance. It we give
+eny
+text of
+document
+to the
+model, it determines the
+topic boundaries.
+well.
+It describes
+where the
+topic
+has been changed.
+Shift Reduce Parsing:
+-
+string = "a-(a+a)".
+Stack
+Buffer
+Grommal!
+Stata, s-a-ala
+s-(a).
+Action
+stack
+Buffer
+Action
+$
+a-(a+a) $.
+sheft.
+$a
+-(a+a) $.
+Reduce Sa
+તુ
+-(a+a) $
+shift
+$5-
+(a+a) $.
+shift
+$s-C
+a+a) $.
+shift
+$5-(a
++a) $.
+shift
+$s-la+
+a) $.
+shoft
+$S-la+a
+>4.
+$5-C5
+>$.
+$5-(5)
+Preduce Sata
+Shift
+Not accepted
+VARDHAMAN
+Q.No.
+PS
+Stack is
+the
+string is
+not only left with
+not accepted by.
+start symbol "8",
+the
+given grammar.
+• String is
+for
+Stuen
+6.
+Geven,
+not accepted through sheft- Peduce-Persing.
+grammar..
+(CYM algorithm).
+G. (v,T.P.S)
+Grammal
+production:
+S-SA
+AAA
+Ab.
+string = "abbb".
+1234
+4 3 2
+S. S. S.
+AAA
+2
+3
+A
+A
+4
+А
+(12) => (11) (22)
+=> SA
+=>.S
+(3,4) (33) (44)
+.A.A
+•A.
+S
+(11)-a.S.
+(22)bA
+(33)→b→A
+(44)b-A
+(23) (22) (33)
+=>. A.A
+. A
+(13) => abb.
+123
+1/25
+12/3.
+(11)(23)
+(12)(33)
+SA
+SA
+S
+(u)Union
+S.
+=> S.
+5
+VARDHAMAN
+Q.No.
+(24) => bbb
+2/34
+(22)(34)
+A.A
+A
+=>> A.
+234
+(14) = abbb
+23/4.
+(23)(44)
+AA
+A.
+1334.
+1/234
+12/34
+(11)(24)
+S. A.
+S
+(1-2)(34)
+S.A.
+123/4.
+(13)(44)
+S.A.
+0
+S
+=> S
+i. The given
+string "abbb"
+15
+member
+of geven grammar.
+VARDHAMAN
+Q.No.
+7.
+Crven strings,
+51:
+"algorithm"
+52:
+logarithm".
+Edit
+Distance
+Method:
+0.
+°
+A
+L G
+"
+0-
+211
+-
+022 2
+ૐ
+2
+5300
+0532
+4
+56
+RITHM
+*+8
+7466
+9.
+45
+ने 8
+34
+5
+6
+4
+G33
+3
+Ꭴ .
+ર
+A 43
+4
+3 m
+3456
+7.
+3 3 4 456
+э
+R54
+44
+4 3456
+7.
+I 65
+55
+5
+4.34 5
+6
+T76
+6
+6654 3.4
+S
+H8
+7
+F 7 7
+6
+543
+i t
+4.
+M98°
+.
+8876 54.
+3
+Distance ="3"
+operations:
+ALGORITHM
+replaced
+4
+LOGARITHM.
+Delete
+6 Insect
+Preplace.
+3 replace
+operations
+Can be specified.
+A-L, LO, O-A.
+7
+VARDHAMAN
+Q.No.
+1.)
+Siri, Alexa, google
+Part-A
+b)
+This
+Process
+15 Called
+Process
+changes
+"mouse"
+M
+to mice" 1.c.
+another
+form
+of the
+Same
+word, so, it
+morphology. The
+Linguistic
+one form to
+Is Called
+morphology.
+© Lemma's play
+as
+lemma's
+Perfect meaning..
+a
+vital
+vole 90
+linguistic definition,
+are
+the
+dictionaly
+In
+with exact,
+leguistic definition, lemmas helps.
+words
+understand the
+Sentence
+64)
+word
+form clearly.
+In linguistic definitions, lemma's
+emproves understanding.
+the
+meening
+do
+Sentence
+e.e. exact
+dictionary word.
+d)
+"International".
+↓
+Stem
+-
+"Internation"
+Attix. - "al".
+(suffer)
+e) Syntax: The
+Sente
+to
+Correct form of
+Sentence
+a
+word
+that
+makes/gaver
+15 called
+Syntax.
+Semantic: Semantics deals
+with
+meaning of the
+Sentence,
+handling
+ambiguity. If
+a
+Sentence
+gives
+more then
+one
+meaning of
+a word
+meening "S
+bered
+on Sentence
+8
+VARDHAMAN
+Q.No.
+Known
+46
+Semantics.
++)
++) lexical analysis
+11) Morphological analysis.
+(1) Syntactical analysis.
+9)
+Shrift-reduce
+parsing algorithm.
+4)
+It
+achet ver
+whether
+the
+SAVED
+string belongs to
+the
+Siven
+Srammar
+d
+not.
+J)
+10
+Edit
+Distance Method.
+operations
+1). Insert
+ti) Delete
+(11) Replace

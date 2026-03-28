@@ -1,0 +1,372 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+PART-B
+6) CYK -cocke younger kasami
+Given GFG
+S-> SA
+AAA
+S7a
+A → b
+String
+=
+ab bb
+2 34
+4 3 2
+ISSASS
+25AA
+S
+4A
+4A
+(11)-a-s
+(22)-b-A
+(33)-b-A
+(44)-b-A
+2
+VARDHAMAN
+Q.No. (1,2) - (11), (22)
+(2,3)
+-
+SA
+=S
+(22)(33)
+AA
+= A
+(3,4) - (33) (44)
+-
+AA
+= A
+(1,3)-
+123
+abb
+(1.1)(23)
+(SXA)
+02)(3.3)
+(SXA)
+SA
+SEA S
+(2,4) 12
+2
+(22134)
+(A)(A)
+3
+4)
+P
+b
+b
+b
+23)(44)
+CAXA
+atal
+A
+VARDHAMAN
+Q.No.
+(14
+'
+2
+ab
+34
+b b
+(11) (24) (12) (34)
+SA) SA
+(13)(44)
+CSAVA
+see) (SICA)
+SA
+SA, A SA
+S
+=S
+A
+S
+Resea
+> SAS
+7. (a) algorithm and
+legorithm
+{algorithm}
+{logarithm}
+logarithm.
+union = { algorithm}
+= 9
+intersection = { algorithm}.
+= 9
+to intersection -1.
+=
+unior
+24
+= °
+VARDHAMAN
+Q.No.
+(b) Edit
+distance method.
+ото
+ALGO
+ŁOGA o
+A レ
+R IT HM
+RITHM
+update update update
++40
+update = (3)
+L 0 G
+e
+2
+53
+A
+RIT H
+M
+3
+4
+567
+8 9
+AL
+-
+3
+2
+R
+5
+4 3
+Ι
+6
+65
+T7
+76
+H
+8
+M
+9
+2
+G3
+04
+2 2
+-
+NN
+3
+3
+456
+7
+2
+3
+4456
+7
+880
+2
+345
+6
+7-8
+5356
+↓
+45
+ч
+34
+554
+6
+6 54
+34
+9
+435
+78
+67
+45
+VARDHAMAN
+Q.No.
+Ф
+G
+A
+1|M
+L
+1440
+G
+0 0
+2
+A
+1
+2
+3
+5 mm
+A
+3
+J
+2
+L
+G3 2
+1
+2
+3
+له
+2
+2
+2
+ㅇㅇ
+4
+3
+R
+5
+4
+-F
+ΙΣ
+下
+6
+7
+7
+9
+3J6
+MJ S
+3
+3
+4
+4
+4
+5
+5
+0
+9
+00
+64
+6
+6
+7
+7
+7
+MJM M55bot
+3
+4
+3
+3
+५.
+6
+7
+25JJJJMJ but
+R
+I
+HM
+4
+5
+4
+5
+99
+4
+4
+SS
+5
+5
+3
+4 3
+JM
+5
+6
+254
+6553
+6789
+6 7 8
+678
+7
+8
+7 8
+56
+7
+0000
+∞ ∞ t
+56
+345
+434
+543)
+5) Shift
+Given
+Reduce parsing
+Sata
+s-a-ala
+S->(a)
+String =
+a-(a+Q)
+Shift
+reduce
+Accept
+error
+Shift - reduce parsing
+reduce - reduce parsing.
+6
+VARDHAMAN
+Q.No.
+stack
+input
+Action
+$
+$a
+$ S-
+a-(a+a)$
+-(a+a)$
+Shift
+shift reduce s-a
+(a+a)$
+Shift
+$5-1
+a+a)$
+shift
+$5-la
++a)$
+S-Cs+
+9)$
+$5-(sta
+) $
+$5-(s+s) $
+$a-(a+a)
+$
+a-(a)
+$a-(a+a)
+· $
+rudure sa, sata
+$5-(s)
+$
+$ a- a
+$ 5
+S
+$
+reduce ata-s
+rudie
+a-a->s
+accepted
+reduce sa
+Shift
+reduce sa
+shift
+redere sa, sata
+credorte a+a-
+PART-A
+1 (a)
+Siri, Alex a
+✓ (e) Syntax - teels the
+sooods love the what is
+wrong with the sentence
+Semmantic - it tells the relationship between
+words sentences de
+7
+VCE
+VARDHAMAN
+Q.No.
+(9) shift reduce parsing
+(h) union
+g
+the language.
+(1)
+Go {G, 0, 0, DY
+{G, O, A, T}
+union = {G, O, ID, A,T}
+"
+5
+intersection = { G, 03.
+= 2
+como interscation -1
+unior
+2
+-1
+(J)
+Inter insertion
+-
+to insert the letter.
+Deletion
+updatation
+-
+to update
+-
+to delete the lither.
+the letter

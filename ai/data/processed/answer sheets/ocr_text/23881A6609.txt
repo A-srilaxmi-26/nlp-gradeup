@@ -1,0 +1,391 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+PART-A
+10) Personal assistants:
+1) Alexa (Amazon's Food created personal
+assistant
+ii) Siri ( Google's
+Thex
+ах
+mary
+Personal ossibant
+chabbols like chaligot, Gemini
+and ebc.. who support speech recogonizatio.
+a roll as personal assistant.
+and con
+go play
+b) The lingistic process which changes the
+word
+mouse bo it's
+plural form 'mice
+Or we can also say Diction form is called
+lemmatization
+c) lemma ploys a Important role in linguistics
+definations by providing the exact meaning
+words it helps by reducing like
+of the
+complexity to undersbond a word.
+2
+VARDHAMAN
+Q.No.
+Given
+International
+In prefix
+berna rool
+bional suffix
+e) Synbax- Ib detins and tells us how a basic
+strueber of a
+ex's
+"
+sentence should but it
+A cab cabs a cake"
+gromobically correct and also mokres serve
+"A cake eals a cab
+gramatically concit and bub doesn't make sence
+semanbrer This where semantic somes it
+looks for the meaning of the sentence and
+sees it its correct or not like makes sence
+ornote
+j) diffent operations U/ E-dili distance method
+axe:
+i) Add
+delete
+i) update
+VARDHAMAN
+Q.No.
+i)
+S
+°
+2
+23
+2
+1
+0
+G 0 0 D
+S-
+27
+Ο
+3
+2
+1.
+जलबन
+3
+2
+1
+2
+J
+3
+2
+2
+2
+Dishonce =
+=22
+0
+A
+T
+Jaccord
+12
+VCE
+VARDHAMAN
+Q.No.
+PART-B
+5) Given
+Sata
+S-a-ala
+5 ->(a)
+string ) "a-(a+a)"
+reducing
+$
+string
+(Jα-(ata)
+Sa
+$-(a+a)
+Орехавтом
+Shift a
+reduce sa
+$5
+5-(049)
+Shift
+-
+$5-
+$(a+a)
+Shitb (
+$5-C
+sata)
+Shift a
+$5-(04
+$+9)
+Shift +
+$s-Ca+
+$0)
+Shift a
+$5-(ata
+$2
+reduce stata
+$5-15
+$)
+$3-(5)
+$
+$5-(a)
+$
+$5-S
+$
+$a-s
+$
+Ba-a
+$
+$ 5
+Shir-b
+reduce sa.
+redures-> (a)
+reduce s-a
+redues S->a
+reduc sa-a
+reduced
+VARDHAMAN
+Q.No.
+Given
+Ue (VIT, P,S)
+SSA
+AAA
+Sa
+A-b
+45
++ S
+1
+S
+2AAA
+3A
+나
+A
+D
+Stay
+I
+3)
+abbb
+1 2 3 4
+1, 1) =) α, a
+-) S
+17) (2,2) =)
+bib
+:) A
+Phrs 2
+in) (3.37)
+b, h
+4) A
+in) (4,4) :) bih :) A
+wy (112) :) (1,1) (2,2)=) (0,0) (b,b)
+=) (S,A)
+:) S
+vi) (2,3) (22) (3,3)= (b,b) (b,b)
+5
+->
+A,A
+-) A
+VARDHAMAN
+Q.No.
+vi) (3,4) =) (3.3) (4.4):-)(5,3) (bib)
+= A
+A
+=) A
+Vin) (1,3)=) (1.1) (2,3), (1,2) (3,3)
+4687
+=) SA
+SA
+?
+S
+S
+7
+S
+it) (2,4): (2,2) (3,4), (2,3) (4,4)
+-)
+AA
+A A
+- A
+A
+/
+F) A
+x) (114) =) (1,1), (4,3) (3,4)
+2) SA A
+SA
+Phos
+2
+сто
+Phose 3
+(112) (2,3) (4,4)
+A
+~phos 4.
+(SA)A, SPA), (SAPAS(A,A)
+-) SA, SA, SA, S.A
+2) S
+S,
+=) S
+S, S
+6
+VARDHAMAN
+Q.No.
+it is a member of KYR/ or gre
+។
+3
+21
+५
+LAAA
+3AA
+ча
+As we
+can see
+the
+string 'a bbb' 13
+the string a
+member of given gromere " G = (V,i, P.S)"
+7 Distorce of two strings
+S1=) "algorithm
+1
+01
+91
+-
+-
+21
+52 =) logarithm
+ogarithm
+23 45
+G
+789
+2
+2 3
+2 2 2
+323
+3 4
+JAJ mm J Jhon
+3345678
+445678
+ப
+4
+S
+678
+45678
+34567
+443456
+7655554345
+6
+b
+7
+877
+6 5 4 3
+4
+76543
+3.
+'0
+4
+rs
+4
+33
+654
+6
+h
+35
+876
+9
+7
+VICE
+VARDHAMAN
+Q.No.
+)3
+The Disbonce =) 3
+4 Topic Bouday detection:
+In this method we
+bry to find the
+boudary between bwo bopics.
+like whee one bopic ends and anther
+sbarts.
+we can implement this method using
+Mary bechniques
+1) Brikfone:- By comparing the bwo
+Pors if we have like that
+13
+i) specific wordst
+we con
+use phron
+and cle
+like "Hover" "proving on to ".
+kind of phoose which typical used
+before shifibing to next topic.
+VARDHAMAN
+Q.No.
+NB) ML: By braining
+a model using bre
+serbores where a topic is changing and
+is how its shifting and
+bell it this
+also by
+like
+by comparing the common word,
+one pov's has (virat, cricket) wase
+has (v8, 13MW) which stok
+os other
+Shot its a difrent topic using cosine
+Similay by and simile modry.
+This are on bechnigus we can use to deter
+Gopic boudoy's.
+2) we
+use mobhods like this bo debemine
+вы работалс
+1) Accurryt baital final / of how
+much did the model predreht
+Comell
+ii) pressions How dose was each time
+-ib predicted a like how
+presice it was, Oub of Kokol who
+ibs predicted which where conc
+VICE
+VARDHAMAN
+Q.No.
+recall:- out of like avilable predichy
+I how many did it. predial
+F1 Scont
+meon of presion and
+recall
+we have differnt approcchs to debams
+Structs or document
+1) rule basedi
+This not perfet every bine
+-> It can be wrong
+- To much effort to speakly bre
+rules
+In potomore stale it can be said
+to be at louest
+1) ME :-
+знежие
+Jive
+σ
+lino model daba
+and featurs
+2bs time consuming
+-Bub is bebber and more
+accurobe
+thon rule based
+10
+VARDHAMAN
+Q.No.
+iii) DL-
+Hox
+we only give bre dolls its deform
+bhe Hours
+- Eli can be time consuming to broin
+-72bs in best of all other bechning
+PART-A
+P) Synbox analysis a procets:
+X
+1) Deburrsin morphology.
+1) Interfon Increbranal morphology
+g) shif reducing par
+Shift reduce parsing algorithm is uses.
+used for stock and butter to proces
+inpuli symbols
+h) Ib defermins weatherlite given string
+grammer'
+is a part of-
+er in chol
+Parsing
+11

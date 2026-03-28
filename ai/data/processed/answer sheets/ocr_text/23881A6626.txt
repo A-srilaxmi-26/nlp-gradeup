@@ -1,0 +1,240 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+Part-B
+Unification based mo.
+→
+→
+morphology
+• Unification band morphology.
+morphology
+•Morphology
+means
+forming
+the words
+is a
+type of
+the internal structure
++ Unification based morphology, defines the
+in it
+constraints
++ Thon defined constraints are used to form the
+words.
+- These contraints helps,
+in to identify which words.
+can be formed with the help of t
+them
+> In unification brued morphology. final word of
+sentence
+playe
+a crutial role.
+Сан
+that
+final
+- All the features of a particular sentence
+be extracted and explained through
+words.
+Eg: Rajir eats an
+apple
+final word is apple
+a
+Apple is the word which determines the action done
+by Raju
+- Thi is a time
+- It is complex.
+taking morphology
+VARDHAMAN
+Q.No.
+⑥Topic boundancy detection
+-->Topic boundary detection is a method of setting
+boundaries.
+Text segmentation is also a method on
+follows topic bundany detection.
+The tank
+technique
+tation determing when the topic
+Segmentation
+should end.
+The
+point
+at which the topic should end, so that
+it creates a boundary offer it is completed.
+- The text segmentation helps
+us lo
+90
+study
+understand about the document of the topic
+easily.
+a news channel,
+For example, while watching a
+operator shows about the weather,
+the
+-politics, education
+one by one at a time by using topic boundary
+detection.
+• Document Classification:
+in Natural
+1) Document classification of
+best application in
+*) Document is classified
+a
+summarizing it is
+Notewood Language Processing
+or should be summarized in
+that it should be easier to undent and
+a way
+the user
+for
+VCE
+VARDHAMAN
+Q.No.
+⑦Griven, two strings
+"algorithm", "logarithm"
+o) Jauard Distance (ngrams=3):
+We know that,
+Janand Distance = 1- Janand Index
+Janand Index =
+| Anel.
+IAURI
+Janavid Distance > 1-
+ཀསཡs - 3
+AnB
+IAUBI
+" ["ay" "on" "the"], ["log","oni", "then"]
+"AnB = ["thm"]
+(AnBl=1
+AUR" ["ay", "on", "the", "boy", "on"]
+TAUBI=5
+=\AABI a 1 202
+IAUBI
+Jacand Index
+5
+Jaccard Distance 1-0.2
+2
+50.8
+VARDHAMAN
+Q.No.
+b) Edit Distance:
+Edit distance is
+two words
+It is calculated
+nothing but the dissimilarity between
+Que
+how
+changed to form.
+strings:"","
+• String 2: "l'"
+ase, Isso, ota
+:. Edit distance = 3
+• many
+letten need to be
+string with the other
+"""""""""m"
+-string
++ Approaches in structure
+documents:
+Inflectional mot
+morphology:
+->Inflectional morphology,
+internal struct core
+Tensee play.
+The
+meant
+forming the
+་་དང་་།
+the word
+tenses
+a crutial note in inflectional morphology
+meaning changer according
+changed
+by: I play → played playing]
+[work + worked, working]
+to the tenses
+VCE
+VARDHAMAN
+Q.No.
+i
+Derivational morphology-
+means
+forming
++ Devivational morphology.
+by adding offices to the world.
+The
+I meaning
+of suffices
+the words
+• the word changer by aditing prefines
+to the nook word!
+fg: [believe -> un-believe-able]
+Compounding.
+adding of
+• morning ful
+• Compounding
+menning ful
+means
+combination
+19
+giver
+another
+aningful words which
+word
+Eg: [sun+flower - Sunflower ]
+Ambiguity.
+two
+Ambiguity
+means a same wad of a
+gives two different meanings
+①Out of voabulary words:
+abie
+These
+meaning
+•phrase which
+the words which does not have a
+and not available in
+dictionary
+Specific
+6
+VARDHAMAN
+Q.No.
+Part-A
+0
+a) Alexa, Sixi, chatGIPT
+b) Generative morphology
+Lemma means rules.
+used to form
+form linguistic definition
+Stem nation-
+prefix: inter
+не вой
+Su
+e) Syntax : It defines how to form a word in which order
+it should be formed
+Semantic: It gives the literal
+9
+give
+phrase
+meaning of
+the word
+7
+VARDHAMAN
+Q.No.
+Pos
+tagging. parsing
+2) Shift reduce pruning algorithm.
+CYK
+algorithm's
+main
+gak goal
+is to convert the
+CFG to CNF
+Janand Distance =
+i) Rom operations Invent, Delete
+Griven, ["Go", "00"], ["GO", "AT"],"ggmms-2
+1- AnBl
+hubl
+=2
+3
+2
+01-1 + 2 = 0.67
+j) Insent, Delete
+8

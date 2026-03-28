@@ -1,0 +1,383 @@
+Name of the Subject
+Programme
+Examination
+Max. Marks
+VCE
+VARDHAMAN
+COLLEGE OF ENGINEERING
+(AUTONOMOUS)
+(Affiliated to JNTUH, Approved by AICTE and Accredited by NBA)
+Shamshabad, Hyderabad-501218
+SCHEMA OF VALUATION
+Natural language Processing Subject Code
+:
+: BTECH
+: Regular/Supplementary
+: 30
+Year
+Date of Examination
+Time of Examination
+:A8706
+13/08/25
+FN
+l'a)
+b)
+Any two Personal assistants
+Siri, Amorzon alexer,
+-0.5 mork cay
+Any morphological Technique mome
+they can give ; & simply Thorpholory.
+-
+1 Thank
+c) Lemina in a base form of a word and can be
+fused for morphology, semantic understanding
+understanding the words
+Any example
+2)
+-
+0.591
+runs, ran, running
+lemma world - run
+international
+inter + nation +al
+(noot)
+17.
+(Buffin)
+e) syntax - structure & allongement of which in
+Semantics
+-
+a sentence
+0.51
+meaning of words, Phrones in
+a
+sentence
+0.5M
+VCE
+A
+Dependency
+Constituenty based Parning -0.511
+based Passing
+-0517
+shift- redule Passer
+Π
+Bottom -up Parning, to recognize the
+given string is accepted by the grammar
+-
+(11)
+i) GOOD
+GOAT
+for ngrams = 2
+=A
+GOOD- 'GO,00', 'OD
+GOAT - 'GO', 'OA', 'AT' = B.
+· Jaccard distomle= 1- Jaccard Simularit
+Jaccard Simutority =
+ΑΛΒ =
+TAUB)
+Jaccard distance = 1-0·2=0.8
+;) operations of Edit Distance Method
+-
+IM
+Insection, Deletion, updation (of) Substitution
+VCE
+2) Performance of approaches
+- Accuracy
+-
+- Precision
+-Recall
+-
+FL score
+Mean Squared cerr
+Tame Positives
+Precision
+-
+TP+ FP
+Recall
+=
+IT
+No. of Correctly Identifial Sentence
+Boundary
+-
+IM
+Total Number of Actural Sentence
+Doundaries
+Fiscore=
+Precision & Recoll
+2x
+Precision + Recall
+any
+one
+Mean Squared error = 1
+-
+1 x E (yi - ŷ₁) 2
+211.
+Where
+प्रi =
+actual valuce
+Уї
+Predicted value
+n = no. of dato Points
+3) Unification Based Morphology
+-
+Itina process of merging two or more sets of
+features like attribute value pairs
+feature structures:- which consist of
+attributes and Their coresponding vales
+Morphological rules:- This will Combine
+and what features must agree
+thandling agreement &e inflection:-
+(311)
+Different parts of sentence munt shore
+Certain grammatical features, These multiple
+-fentures internt to produce the correct word form.
+Example
+Walked
+feature structure
+Root; "Walk"
+Pos: "verb
+Tense: Past ("ed")
+Pos suffix
+Unification
+Root; "walk"
+Pos
+Verb
+Teme Part
+(25)
+E
+и)
+4) Topic Boundary Detection
+7
+involves in identifying points within a text
+Where
+application
+topic & subject matter changes
+- Text Summarization, Content
+Segmentation, decument clamfication and
+information retrieval.
+Keyword Based Approaches
+TF-IDF (Term frequenty Co Inverse Document frequenes)
+Cosine Similarity
+Infervised learning
+-
+-chustering
+explanation (311)
+Stack
+Input Buffer
+operation
+a-(a+9)
+Shift
+$9.
+-(ata) $
+Redule Sa
+$5
+--(ata) $
+Shift
+$5-
+(ata) $
+Shift
+$5-1
+ata) $
+Shaft
+$5-1a
++9) $
+Redule Sa
+$5-15
++a) $
+Shift
+$5-15+
+a)$
+Shift
+VCE
+& 5-(sta
+$ 5-(sts
+2$
+Reduce Sa
+1
+Redule Ssts
+(41)
+$5-15
+2
+Shift
+$5-(5)
+$
+Cronor.
+(IM)
+peres, The string connot reach the
+Start Symbol S'as There is no Production
+which com
+S-(S)(8) S-S-(s)
+Sive
+Hence the staring counot get accepted.
+SSA..
+AAA
+Sza
+abbb
+A-b
+4
+3
+2
+1
+abbb
+1234
+2.
+ন
+3
+SSSS
+AAA
+ΑΙΑ
+11-a-s
+A
+༥
+22-b-A
+33-b-A
+&
+uu-b-A
+Procedure
+-
+311
+VCE
+12
+-
+-
+(11). (22)
+S.A
+SA
+-
+S
+-
+34 - (33). (44)
+-
+13
+-
+-
+A A
+AA
+123
+A
+(11). (23) U (12). (33)
+S.AU S
+US.A
+•
+A
+SA
+S
+US.
+-
+S
+14
+-
+1 2
+3
+4
+23-(22). (33)
+-
+A. A
+AAA
+24- 234
+(22)·(34) U(23) (44)
+UAA
+1
+A. A
+AA
+UAA
+A
+UAA
+234 0 12/34U
+(11). (24) U (12) (34) U
+123/4
+U (13). (44)
+S
+.
+A
+S
+.
+U
+A
+U.S.A
+SA
+U
+SA
+Ө
+S
+A
+S
+U
+S
+US
+=S
+Since at the position of triangulos
+Chast
+we
+Sot
+S'at (1,5)
+Hense
+we com Sony that
+the given
+string
+abbb
+is member of the
+given
+Slammal
+7).
+algorithm
+Logarithme
+either algorithm to logarith
+logarithmn to. algorithm distance
+Jediz
+Jaccard distance for ngrams =3
+algorithm = { "alg", "lgo", "gor", "ori", "git", "ith", "thm"t- A
+logarithm = { "log", "oga", "gas", "asi", "out", "ith", "thr") = B
+Jaccard Sinularity
+-
+TAMB)
+(AUB)
+Jaccard diatomle
+=
+1-Jallard similarity
+1
+1- 0.27 = 0.73
+(2.511)
+0.27
+b) Edit distance method.
+10
+garit h
+m
+23
+4567 8
+9
+a 1
+1
+2334567
+8
+12 1
+2
+344567
+8
+8
+(1.5M)
+932 22.34567
+0432 3 3 4 5 678
+954 3 3434567
+1 6 5 4 4 4 4 3 4 5 6
++7 655554345
+h 8 7 6 6 6
+3 9 8 7 7 7
+65434
+76543
+In
+total
+we
+have 3 Substitution
+operation
+Substitute
+a with I
+with
+0
+'0' with
+a
+Total
+3 operations,
+Matrix
+should Jatisfy as the Intrin
+fill with 's' wit at position (9.9)
+Das

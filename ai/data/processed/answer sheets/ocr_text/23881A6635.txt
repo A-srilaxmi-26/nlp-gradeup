@@ -1,0 +1,514 @@
+VARDHAMAN
+Q.No.
+START WRITING FROM HERE
+Part-A
+1. a) Speech Recognition:
+1. Goring text to the Google.
+voice assistant.
+2. Google
+b) The linguistic process
+་ ་ ་ ་ ་ ་ ་ ་
+that changes
+changes the singular
+houn "mouse" to its plural form "nice" by
+changing the affixes without losing the root
+word meaning (on core meaning.
+This process is called morphological analysis.
+c) 1. Lemma is a
+part in lemmatization that
+tells that reduction of
+2. It plays
+a word to its
+base on grammatical con dictionary format.
+a key role in linguistic definitions.
+can be obtained surely.
+4. It is a valid word i.e., lemma.
+3. The root word'
+d) Given word
+stem: nation
+ee
+"International"
+By using morphology
+we
+get stem and affives.
+affixes: inter (prefix), -al (suffix).
+2
+VARDHAMAN
+Q.No.
+e> Syntax: Syntax is the correct anangement of
+words based
+Ex: I am
+Oh
+grammatic rules.
+good listener.
+Semantic: Semantic in NLP means obtaining the
+root word and meaning from words.
+It
+may posses same core but different actions.
+(on) situations.
+Ex: run, runs, running, runned.
+Đ Approach to syntax analysis:
+*User grammatical rules and amangements.
+* Separates according to the phrases of
+grammarto form in a
+synfax way.
+9) shift Reduce parsing algorithm.
+b). In chart porsing, CYK algorithm flows based
+on the chart valves (m meaning of words in
+the chart.
+9. The chart labels are
+chart parsing.
+only considered in the
+3. It achieves an reduced grammar.
+3
+VARDHAMAN
+Q.No.
+CYK algorithms calculates the string
+according to the given grammar
+productions.
+For example, abbb.
+in (11)
+a is
+that
+bis
+so the production of
+S
+grammar is
+in 2,3,4 places.
+so that the
+only (2,2), (3,3) and (414) can be
+generated through A production only.
+(1,1)
+→
+a (s)
+b
+(2,2) 6 (A)
+(3,3)b(A)
+(419)-6 (A)
+(2,3)
+(22),(2,3)
+A. A
+(1,2)
+(1/1), (1,2)
+S, SA
+SA
+(3,4)
+(513),(314)
+A, A
+AAA
+AS-S
+(113)
+(1.4)
+(2,4)
+(11), (3)
+(4,4), (34)
+(2,2),(314)
+S, A
+SA
+S
+A,S
+AS
+A,S
+AS
+12
+VARDHAMAN
+Q.No.
+Therefore, it tells that the given string
+is present in the grammar
+algorithm
+as the
+productions are fully filled.
+2. Performance Approach:
+Performance approach can be defined as
+how well the performance is evaluated in
+NLP.
+There are variour approaches to evalutes
+performance metrics.
+Those
+are
+1. Accuracy
+namely:
+2- Precision
+3- Recall
+4. F1 score
+5. Confusion matrix
+Accuracy: Accuracy is defined as the no.
+of predictions to the total no. of
+predictions.
+Number of predictions
+Accuracy
+10
+Total no. of predictions.
+Easy, simple to access.
+m
+13
+VARDHAMAN
+Q.No.
+Precision: Pression is used when false positives
+are carthy.
+Precision
+=
+True positives (TP)
+True Positives (TP)+ False Positives (FD)
+Recall: Recall is used when false negatives
+corffy.
+are
+Recall
+True positives (TP)
+True Positives (TDS+ Fake Negatives (FN)
+F-1 score: Combination of precision and
+recall
+for
+measurement.
+accurate performance
+Precision x Recall
+F1 score = 3x
+Precision + Recall
+Confusion matrix: A table that
+the various structures of the
+positives and negatives.
+Organize
+It tells about actual and predicted
+positives and negatives.
+14
+14
+VARDHAMAN
+Q.No.
+Predicted Positive
+Predicted Negative
+Actual Positive
+True Positive (TP) Fabie Negative (FN))
+Actual Negative False Positive (FP) True Negative (TN)
+There
+are
+the various performance approaches
+in structure of documents.
+This performance approach helps to measure
+hope well the system is evaluating
+the model.
+15
+VCE
+VARDHAMAN
+Q.No.
+i) Jaccard distance:
+J (A,B) = 1-| A|
+"GOOD"
+AUB
+and "GOAT' are two words
+let A= GOOD
+·let B = GOAT
+AT
+Але
+=
+= २
+AUB (G,O,A, D,T) = 5
+Jaccard distance : 1-1/2
+1-0.4
+0.6
+;) Edif distance: Edit distance is nothing
+but
+a
+F
+distance calculated within the
+change of
+a word.
+the grammar (m letters in
+* It firstly checks the letters involved.
+* Identifies the different no. of
+*Calculates edit distance.
+3741
+letters.
+VARDHAMAN
+Q.No.
+Part-B
+3. Unification based morphology:
+*Morphology is a branch of
+linguistics that studies
+the internal structure of the words and the
+the meaningful morphemes.
+way
+words
+process
+*Morphemes is nothing but smaller meaningful
+units in
+a
+word.
+→ Unification based morphology user feauture
+structures like gender, number, place, etc to
+defermine the morphological analysis.
+-> It is
+more flexible and easier to
+handle exptions i..., exceptions.
+7
+This morphology is based on unification
+rules which processing the words.
+It mainly considers the situation and
+the structures like gender, colour, number, etc
+like unique specifications of the word.
+→ Unification based morphology,
+uses unification
+rules to compute the morphological analysis.
+Example:
+For example, let us take
+It
+Can
+be written
+unification rules.
+a
+root word "write"
+in mdy forms based on
+5
+VCE
+VARDHAMAN
+Q.No.
+• Adding 's; to the root word tells the
+present situation i..., 'writes'
+* Adding ing to the root wood i..., writing.
+* Let us take another example 'run' as root
+word
+*Adding 's' implies runs.
+• Adding ring implies running
+*Adding hable implies runnable.
+* These are the morphological analysis of
+the root words.
+*It specifies a correct meaning.
+*This is based on the feature structure
+and unification ruler.
+*Therefore, it is called unification based
+morphology.
+4. Topic boundary defection method:
+.
+* Topic boundary defection method is a
+process to identify where one topic
+another topic begins in a
+a conversation.
+ends and
+senfence (or)
+Let us
+take
+an example conversation of
+talking about sports and food.
+Here, we consider sports and food are
+6
+VARDHAMAN
+Q.No.
+felling
+both separate topics. When the speaker is
+about sports and shifted to food topic
+then the point where he shifts the
+topic is called topic boundary defection.
+A point where the topic changes from
+one to another in
+a sentence or conversation"?
+te
+Ex: I played cricket in the evening and had
+Shacks at 7 pm.
+Here, in the above sentence it is clearly
+showing or telling about playing and eating.
+'and' is the topic boundary detection in
+this sentences as it separates the action.
+about playing and eating i..., two different
+topics.
+Methods:
+1. Keyword Matching: User keyword matching
+in sentences for easier
+defection of topic boundary.
+2. statistical Methods: Uses probabilities for calculating
+the differences in the
+Various sentences.
+3. Machine Learning: Machine learning can help
+to leam from past data
+to predict on defect.
+7
+VARDHAMAN
+Q.No.
+*These are the three different methods
+used in topic boundary detection.
+* Keyword matching helps to find out
+same keywords in the sentences
+conversations so that topic boundary
+defection will be easier.
+5
+*Statistical Methods uses.
+occurance
+or
+probabilities of
+of words and calculates to
+know the exact boundary.
+* Machine Learning models can be learnt from
+the past data so that we can detect
+the topic boundary based on the
+previous data.
+These are the 3 methods in topic
+boundary defection which helps us to know
+about topic boundary exactly with
+some rules based on methods.
+5.
+Shift - Reduce Parring:
+.
+*shift- Reduce Parsing is nothing but an
+algorithm that uses
+a stack and buffer
+to process input symbols.
+*If he get the fort symbol then accept.
+VARDHAMAN
+Q.No.
+Given grammar: s→ at a
+sa-ala
+S→(a)
+Input string
+ce
+a-(a+a)"
+Shift. Reduce Parsing:
+Step
+stack Input
+Action
+о
+[ J
+a-(a+a)
+shift
+1
+a
+-a+a)
+Redye to s
+2 ch
+S
+-(a+a)
+shift
+S-
+a+a)
+shift
+f
+S-C
+a+a)
+Shift
+56
+S-Ca
++a)
+shift
+6.
+S-(a+
+a)
+shift
+7
+S=(a+a
+)
+Shift
+8.
+5- (ata)
+Reduce (ata)
+9.
+S-(S)
+Can't accept.
+As we perform shift reduce parsing to
+the given string a-(ata) he can't get
+the original com previous grammar. i.e., S.
+VARDHAMAN
+Q.No.
+5
+Given
+grammar:
+sa+a
+s- α-a/a
+5- (α)
+For string "a-(a+α)
+Shift Reduce Parsing
+Step Stack
+Input
+Action
+0-
+a-(a+a)
+shift
+a
+-(a+a)
+shift
+232465
+น
+9-
+(ata)
+Shiff
+a-C
+ata)
+Shiff
+a-(a
++a)
+Shiff
+a-Cat
+a)
+shift
+а-Саха
+)
+Shift
+a-(a+a)
+toer
+a-(a)
+7
+8
+9
+10
+12
+a-s
+9-s
+а-а
+S
+Replace & with a
+Reduce a-a
+(s-sa-a)
+We get the start symbol.
+Hence, we accept the grammar.
+Replace at a with a
+Reduce a
+to
+J
+Reduce a to s
+10
+10
+VARDHAMAN
+Q.No.
+6.
+CFG: Context Free Grammar is a set
+of
+instructions or
+inputs.
+G= (V,TIPS)
+programmable language
+- set of non-terminal's (A,B,C,--)
+I set of ferminals (@b,c,d,.-)
+set of production rules
+P
+S→
+•
+✓ start symbol..
+Given production of
+S→ SA
+AYAA
+of the
+grammar are:
+S→ a
+Ab
+String
+=
+abbb
+Let w make numbering to the sting
+a b b b
+1 2 3 +
+Let us
+check the given grammer is
+not using
+member (on)
+CYK algorithm.
+4 2
+g
+Ar
+S
+SAS
+2
+AS
+A
+A
+M
+4
+AS A
+A
+11
+(11)>a

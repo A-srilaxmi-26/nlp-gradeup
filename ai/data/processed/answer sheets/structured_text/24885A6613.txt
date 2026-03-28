@@ -1,0 +1,33 @@
+===== PART A =====
+
+1a | ) START WRITING FROM HERE PART-A →Google assistant → Alexa /siri → chatbots.  - log, oga gar, ani, rit, ith, thm ' Jaccard Distance = (ngrams) = 3. AOB AUB 20.207 11) 30 (207 " 22 80 3 0.207 3 Analyzing - 20 both word it, ith, thm are same and other are different.
+
+1b |  mouse to mice This process is called as lemmatization. The plural. form of mouse can't be mouses, it can have ambiguity.  Edit Distance method. Insertion 124 deletion updation. H+1+1 8 Q.No. 109. algorithm logarithm ALGOR 2 same= diagonal. diff = min+1 T HM LE о ' 2 3 J 9 L 1 12 02 22 d G3 3
+
+1c |  Temma play a vital role in linguistic definitions. because it gives the real word.
+
+1d |  -> Example for stemming. studying studi - →For lemmatization. studying study. - umma is the real and accurate word. International stem. Inter +nation + al. stem-nation Im prettx Inter suffix-al 2 Q.No. +) 9)
+
+1e |  syntax sentences checks the structure of the word or where as semantic checks, the meaning of the word or sentences. Example- For syntax- and F07 semantic. Bank river Bank, money bank. The approaches to syntax analysis used in treebanks. → Rule based approach All Brown are- → Machine learning based approach. parsing shift reducing algorithm..
+
+1h |  CVK → сук means coche younger kasami. receive that the string. is a member of the given grammar or not. 3 Q.No.
+
+1i |  un happy stem happy. pretix un suffer - ii) unwanted. Stem want prefix Suffix un - ed. iti) International. Stem-nation. pretix - In suttix-al 12 23 Q.No. iv) Beautiful Stem-> Beauty. pretix - suffix → ful v) CHASuccessful Stem- success. pretix ain suttix tul -> By Morphology. -> the word is divided. in Stemp words and Affixes.. stemming gives fast. by not the correct or real word. Lemmatization. gives slow but gives correct and real word. with more accurate values. 13 VCE Q.No.  GOOD ngrams = 2. GOAT GOOD - GO, 00, 00. GOAT 'GÓ, ÓÁ AT distance = AOB AUB Jaccard distance - 0:2  Insertion ti) Deletion. lii) updation. Q.No.  Lexical approach- In this. the sentence on text is divided into tokens o7 words, to identity its identity. example- Nani is tired so be want to sleep" Nani', is tired' so', 'he'. 'want': 'to' 'sleep' " 10 Q.No. ii) stop word approaches - In this, it will identity. topic is ended the stop word where the Example - so, however, alright etc.... iii) Machine learning approaches - Based on dat aset the model identifies where the topic was ended by the stop words or symbols (special). → Topic Boundary. Detection Method is used. to identify where the topic was ended. It also identifies. where the new topic is going to begin. This is done based on the ·Similar words. that reduces end of the paragraph. → Also checks the pragmatic phase because is that sentence is ending in which manner. 11
+
+1j |  Ditterent operations in Edit Distance Method are-
+
+
+===== PART B =====
+
+2 |  performance of approaches in structure of documents are OR based on precision recall . F1 score 15 Q.No.  d $ 5-(s) (or) in $ shift sht reduce atats shift not accepted. 5 Q.No. u
+
+3 |  • unification based morphology. It is the systematic methods where it uses unification with extrac -Hon of features. with the morphological words. → Morphology means. dividing the sentence Into words called morphemes.. → unification based morphology is the combing. tion of stem words and - T Affixes Affixes can be prefix or suffix. example-  2 S S S S  Jmm 32 m 22 4 A4 m 4 3 R 5 4 4 44 f w 3 4 3 3 14 5 6 7 4 4 55 5 | 5 67 83 G 1 7 ૧ 9 3 4 امر 55 JJ G 7 6 1 I G 5 5 55 4 3 4 5 6 T י 6 6 9 65 4 3 4 5 H 8 7 F 7 7 G 54 3 4 M 9 8 8 * ૬ ד 6 5 4 ③ Edit distance method. with all operation, the distance = 3. 9 Q.No.
+
+4 |  Topic Boundary Detection Method. Topic Boundary Detection Method is used to Hind where the text or sentence. ends or stops. → Ending up the paragraph and. of new paragraph. begining is detected by the topic Boundary Detection Method. Topic boundary is detected when the similar words are getting → And ·less during the paragraph. using full stops. can also detects that topic has been ended. → Topic Boundary Detection Method follows some approaches to find where the topic ended and the new topic begins. → some of them. are • lexical approach, stopword approach and Machine learning approach..
+
+5 |  5 → at a sta-ala 57(9) a-Cata) stack butter/input output $ -(049-(a+a) $ shift $ 9 --cata) & Shift $0-(0-10) (9+9) shift $ a-c 9+α) $ shift $ a-ca +a) $ shift da-cat 9) $ shift $ a-ca+a. ) $ chitt & a-ca+a) d shift $ 9-(s) d shitt $ S-(s) 14 not accepted. ото Q.No.  PART-B shift reduce parsing. sata sa-ala Given string "a-(a+a)" s→ (a) stack butter/input A output. $ a-(ata) $ $ a -(ata) $ shift reduce. 579 $5 -(a+a) $ Shift $ 5- (a+a) $ shift $5-C a+a) $ Shift $ 5-ca ++α) $ • </shift $ 5-ca+ ) a) $ $ 5- -(a+a ) $ && s-cas
+
+6 | . S-SA 1 A¬AA 2 A A K 519 A A 3 A → b.. ค C 4 String abbb 1234 (111)→ 9 →5 (212) b→A (313) b A (414) → b → A (112) = (111) (212) = SA (SSA) = 5 (213) = (212) (3,3) = A A = A (A7AA) = (3,4) (3,3) (4,4) = A A CADAA) A 6 Q.No. (1.3)= (11 23) (12 33) te 15 A U SA (975A)0 7 ร (2,4)= (22 34) U (23 44) = AA v AA (114) = M (AAA) (1/234) (12/34) (12:3/4) (11 24) U (12 34) U (13 44) (SA) U (SA) U (SA) S (576A) There tore the string abbb is of given grammar. member Q.No.
+
+7 |  algorithm logarithm Jaccard Distance = 3. → algorithm - alg, igo, gor, ori, ait, ith, thm → logarithm
+
