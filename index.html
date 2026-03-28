@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NLP-GradeHub Pro</title>
+
+<style>
+
+/* ================= PREMIUM BLACK + GOLD THEME ================= */
+
+:root {
+  --bg-black: #0A0A0A;
+  --bg-dark: #161616;
+  --bg-card: #1F1F1F;
+  --gold: #D4AF37;
+  --gold-bright: #FFD700;
+  --text-main: #F5F5F5;
+  --text-muted: #A1A1A1;
+  --border: rgba(255,255,255,0.08);
+  --radius: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0A0A0A, #121212);
+  color: var(--text-main);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  width: 250px;
+  background: var(--bg-dark);
+  padding: 40px 25px;
+  border-right: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--gold-bright);
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar li:hover,
+.sidebar .active {
+  background: rgba(255,215,0,0.15);
+  color: var(--gold-bright);
+}
+
+/* ================= MAIN ================= */
+
+.main {
+  flex: 1;
+  padding: 60px;
+}
+
+/* ================= DASHBOARD ================= */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 30px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.card h3 {
+  color: var(--text-muted);
+}
+
+.kpi-value {
+  font-size: 32px;
+  margin-top: 15px;
+  color: var(--gold-bright);
+  font-weight: bold;
+}
+
+/* ================= EVALUATE ================= */
+
+.hidden {
+  display: none;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.upload-box {
+  background: #141414;
+  border: 2px dashed var(--gold);
+  padding: 30px;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.upload-box input {
+  margin-top: 15px;
+  width: 100%;
+  color: white;
+}
+
+label {
+  color: var(--gold-bright);
+  font-weight: 600;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  background: #121212;
+  color: white;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 35px;
+  background: linear-gradient(90deg, #C9A227, #FFD700);
+  color: black;
+  padding: 14px 28px;
+  border-radius: var(--radius);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 20px rgba(255,215,0,0.4);
+  transform: translateY(-2px);
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 100%;
+  margin-top: 40px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+th {
+  color: var(--gold-bright);
+}
+
+.positive {
+  color: #4ade80;
+}
+
+.negative {
+  color: #f87171;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <div class="logo">NLP-GradeHub</div>
+  <ul>
+    <li class="active" onclick="showDashboard()">Dashboard</li>
+    <li onclick="showEvaluate()">Evaluate</li>
+  </ul>
+</div>
+
+<div class="main">
+
+  <!-- DASHBOARD -->
+  <div id="dashboard">
+
+    <h1 style="margin-bottom:40px;">Academic Intelligence</h1>
+
+    <div class="kpi-grid">
+      <div class="card">
+        <h3>Total Evaluations</h3>
+        <div class="kpi-value">1248</div>
+      </div>
+
+      <div class="card">
+        <h3>Average Confidence</h3>
+        <div class="kpi-value">89%</div>
+      </div>
+
+      <div class="card">
+        <h3>At-Risk Students</h3>
+        <div class="kpi-value">14</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- EVALUATE -->
+  <div id="evaluate" class="hidden">
+
+    <h1 style="margin-bottom:30px;">AI Batch Evaluation</h1>
+
+    <div class="form-grid">
+
+      <div>
+        <label>Select Subject</label>
+        <select>
+          <option>Machine Learning</option>
+          <option>DBMS</option>
+          <option>Computer Networks</option>
+        </select>
+      </div>
+
+      <div class="upload-box">
+        <label>Upload Question Paper</label>
+        <input type="file">
+      </div>
+
+      <div class="upload-box">
+        <label>Upload Schema / Rubric</label>
+        <input type="file">
+      </div>
+
+      <div class="upload-box">
+        <label>Upload Student Answer Sheets (Max 75)</label>
+        <input type="file" id="answers" multiple>
+        <p style="margin-top:10px; color:var(--text-muted); font-size:12px;">
+          Maximum 75 files allowed
+        </p>
+      </div>
+
+    </div>
+
+    <button onclick="runEvaluation()">Run AI Evaluation</button>
+
+    <div id="results"></div>
+
+  </div>
+
+</div>
+
+<script>
+
+function showDashboard() {
+  document.getElementById("dashboard").classList.remove("hidden");
+  document.getElementById("evaluate").classList.add("hidden");
+}
+
+function showEvaluate() {
+  document.getElementById("dashboard").classList.add("hidden");
+  document.getElementById("evaluate").classList.remove("hidden");
+}
+
+document.getElementById("answers").addEventListener("change", function() {
+  if (this.files.length > 75) {
+    alert("Maximum 75 files allowed.");
+    this.value = "";
+  }
+});
+
+function runEvaluation() {
+
+  const results = [
+    {name: "Rahul", ai: 8, manual: 7},
+    {name: "Aditi", ai: 9, manual: 9},
+    {name: "Kiran", ai: 6, manual: 8}
+  ];
+
+  let table = `
+  <table>
+  <tr>
+    <th>Student</th>
+    <th>AI Marks</th>
+    <th>Manual Marks</th>
+    <th>Deviation</th>
+  </tr>`;
+
+  results.forEach(r => {
+    const dev = r.ai - r.manual;
+    const cls = dev >= 0 ? "positive" : "negative";
+
+    table += `
+    <tr>
+      <td>${r.name}</td>
+      <td>${r.ai}</td>
+      <td>${r.manual}</td>
+      <td class="${cls}">${dev}</td>
+    </tr>`;
+  });
+
+  table += "</table>";
+
+  document.getElementById("results").innerHTML = table;
+}
+
+</script>
+
+</body>
+</html>

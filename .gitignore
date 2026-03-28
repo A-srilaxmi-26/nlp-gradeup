@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.pyc
+
+# Data (IMPORTANT)
+ai/data/
+
+# Models
+ai/models/
+
+# Large files
+*.csv
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
